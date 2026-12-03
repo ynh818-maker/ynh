@@ -1,0 +1,867 @@
+
+    <!DOCTYPE html>
+    <html lang="ko">
+
+    <head>
+        <title>펜테크</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="(주)펜테크 웹사이트">
+        <meta name="keywords" content="펜테크">
+        <meta name="author" content="CreativeAd CHANG">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="">
+        <link rel="icon" href="../../images/common/favicon_site.ico" type="image/x-icon">
+
+        <!-- Naver -->
+        <meta property="naver:title" content="펜테크">
+        <meta property="naver:description" content="(주)펜테크 웹사이트">
+        <meta property="naver:image" content="../../images/common/og_img_site.png">
+
+        <!-- Open Graph -->
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="ko_KR">
+        <meta property="og:url" content="">
+        <meta property="og:title" content="펜테크">
+        <meta property="og:description" content="(주)펜테크 웹사이트">
+        <meta property="og:image" content="../../images/common/og_img_site.png">
+
+        <!-- Twitter Card -->
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:title" content="펜테크">
+        <meta name="twitter:description" content="(주)펜테크 웹사이트">
+        <meta name="twitter:url" content="">
+        <meta name="twitter:image" content="../../images/common/og_img_site.png">
+
+        <!-- hreflang -->
+                    <link rel="alternate" href="../main/index.html" hreflang="ko" />
+                    <link rel="alternate" href="https://pentech.kr/eng/" hreflang="en" />
+                <link rel="alternate" href="https://pentech.kr/eng/" hreflang="x-default" />
+
+        <!-- JSON-LD -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Restaurant",
+                "name": "펜테크",
+                "description": "(주)펜테크 웹사이트",
+                "url": "",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressCountry": "KR",
+                    "addressLocality": "서울"
+                },
+                "openingHours": "Mo-Su 09:00-18:00"
+            }
+        </script>
+    <link rel="stylesheet" href="../css/style.css">
+<noscript><style>
+    header,
+    footer,
+    main {
+        display: none;
+    }
+</style>
+<div>
+    <style>
+        @keyframes fadeInBox {
+            0% {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes fadeInBg {
+            0% {
+                background-color: rgba(255, 255, 255, 0);
+            }
+
+            100% {
+                background-color: #fff;
+            }
+        }
+
+        .no-js-box {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            background-color: #fff;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 3%;
+            animation: fadeInBg 0.7s;
+
+            .no-js-message {
+                max-width: 600px;
+                margin: 80px auto;
+                padding: 50px 40px;
+                background: #fff;
+                border: 1px solid #e0e0e0;
+                border-radius: 12px;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+                text-align: center;
+                font-family: 'Pretendard', 'Malgun Gothic', Arial, sans-serif;
+                animation: fadeInBox 0.7s;
+
+                h2 {
+                    font-size: 1.3rem;
+                    color: #222;
+                    margin-bottom: 16px;
+                }
+
+                strong {
+                    color: #111;
+                }
+
+                p {
+                    font-size: 1rem;
+                    color: #666;
+                }
+
+                ul {
+                    margin-top: 24px;
+                    padding-left: 0;
+                    list-style: none;
+
+                    li {
+                        margin-bottom: 15px;
+                        font-size: 0.97rem;
+
+                        a {
+                            color: #1976d2;
+                            text-decoration: unset;
+                            position: relative;
+
+                            &::before {
+                                content: "";
+                                position: absolute;
+                                width: 0%;
+                                height: 1px;
+                                background-color: #1976d2;
+                                left: 0;
+                                bottom: -3px;
+                                transition: .3s;
+                            }
+
+                            &:hover::before {
+                                width: 100%;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </style>
+    <div class="no-js-box">
+        <div class="no-js-message">
+            <h2>현재 <strong>펜테크</strong> 사이트는 자바스크립트가 필요합니다.</h2>
+            <p>브라우저 설정에서 자바스크립트를 활성화 해주세요.</p>
+            <ul>
+                <li><a href="https://support.google.com/adsense/answer/12654?hl=ko" target="_blank" rel="noopener">Chrome에서 자바스크립트 활성화 방법</a></li>
+                <li><a href="https://support.microsoft.com/ko-kr/microsoft-edge/%EC%9B%B9-%EC%82%AC%EC%9D%B4%ED%8A%B8%EC%97%90%EC%84%9C-javascript-%ED%99%9C%EC%84%B1%ED%99%94-%ED%95%98%EA%B8%B0-0e3c2d4a-2c5e-4f7c-8f3e-5a9b7b6b2c69" target="_blank" rel="noopener">Edge에서 자바스크립트 활성화 방법</a></li>
+                <li><a href="https://support.apple.com/ko-kr/guide/safari/sfri11471/mac" target="_blank" rel="noopener">Safari에서 자바스크립트 활성화 방법</a></li>
+                <li><a href="https://support.mozilla.org/ko/kb/javascript-settings-for-interactive-web-pages" target="_blank" rel="noopener">Firefox에서 자바스크립트 활성화 방법</a></li>
+            </ul>
+        </div>
+    </div>
+</div></noscript>
+
+</head>
+<body>
+    <div id="cursor"><span></span></div>
+    <header id="header" class="active">
+        <nav id="header_wrap">
+            <div id="header_left">
+                <h1 class="logo">
+                    <a href="../main/index.html" title="홈 이동">
+                        <img src="../../images/common/logo_color.webp" alt="펜테크">
+                    </a>
+                </h1>
+            </div>
+            <ul id="gnb">
+                <li>
+    <a href="../technology/list_01.html">
+        기술공법
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../technology/list_01.html">
+                    루프가드 (지붕방수)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_02.html">
+                    월터가드 (외벽보수방수)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_03.html">
+                    펜터가드 (지하주차장 포장)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_04.html">
+                    로드가드 (미끄럼방지 포장)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_05.html">
+                    폴리우레아 (친환경 방수재)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/cert.html">
+                    특허 및 인증
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../example/list_gallery__bid_4.html">
+        시공사례
+    </a>
+    <div class="sub_menu">
+        <ul>
+                            <li>
+                    <a href="../example/list_gallery__bid_4.html">지붕방수(루프가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_5.html">외벽보수/방수(월터가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_6.html">바닥재</a>
+                </li>
+                        <!-- <li>
+                <a href="../example/list_gallery.html">
+                    지붕방수(루프가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_2.html">
+                    외벽보수/방수(월터가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_3.html">
+                    바닥재
+                </a>
+            </li> -->
+        </ul>
+    </div>
+</li>
+<!-- <li>
+    <a href="">
+        AI 진단
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="">
+                    에어레카
+                </a>
+            </li>
+        </ul>
+    </div>
+</li> -->
+<li>
+    <a href="../contact/download.html">
+        시공문의
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../contact/download.html">
+                    다운로드
+                </a>
+            </li>
+            <!-- <li>
+                <a href="../contact/proposal.html">
+                    제안서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/specifications.html">
+                    시방서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/catalog.html">
+                    카달로그
+                </a>
+            </li> -->
+            <li>
+                <a href="../contact/faq.html">
+                    자주묻는질문
+                </a>
+            </li>
+            <li>
+                <a href="../contact/inquiry.html">
+                    견적문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../about/ceo.html">
+        회사소개
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../about/ceo.html">
+                    CEO 인사말
+                </a>
+            </li>
+            <li>
+                <a href="../about/company.html">
+                    회사소개
+                </a>
+            </li>
+            <li>
+                <a href="../about/history.html">
+                    연혁
+                </a>
+            </li>
+            <li>
+                <a href="../about/vision.html">
+                    회사비전
+                </a>
+            </li>
+            <li>
+                <a href="../about/esg.html">
+                    ESG 경영
+                </a>
+            </li>
+            <li>
+                <a href="../about/vr.html">
+                    회사VR
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../partner/list.html">
+        협력기업
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../partner/list.html">
+                    협약사 리스트
+                </a>
+            </li>
+            <li>
+                <a href="../partner/inquiry.html">
+                    협약 문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="news.html">
+        소식
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="news.html">
+                    소식
+                </a>
+            </li>
+            <li>
+                <a href="list_gallery.html">
+                    언론보도
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>            </ul>
+            <div id="header_right">
+                <div class="shop_button">
+                    <a href="">펜테크 스토어</a>
+                </div>
+                <div class="langauge_wrap">
+                    <ul>
+                        <li class="now">
+                            <a href="../main/index.html">
+                                KR
+                            </a>
+                        </li>
+                        <li class="">
+                            <a href="https://pentech.kr/eng/">
+                                EN
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <button id="menuicon" title="메뉴 열기">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="header_bg"></div>
+        <aside id="drawer">
+    <div class="drawer_wrap">
+        <ul class="gnb">
+            <li>
+    <a href="../technology/list_01.html">
+        기술공법
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../technology/list_01.html">
+                    루프가드 (지붕방수)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_02.html">
+                    월터가드 (외벽보수방수)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_03.html">
+                    펜터가드 (지하주차장 포장)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_04.html">
+                    로드가드 (미끄럼방지 포장)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_05.html">
+                    폴리우레아 (친환경 방수재)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/cert.html">
+                    특허 및 인증
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../example/list_gallery__bid_4.html">
+        시공사례
+    </a>
+    <div class="sub_menu">
+        <ul>
+                            <li>
+                    <a href="../example/list_gallery__bid_4.html">지붕방수(루프가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_5.html">외벽보수/방수(월터가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_6.html">바닥재</a>
+                </li>
+                        <!-- <li>
+                <a href="../example/list_gallery.html">
+                    지붕방수(루프가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_2.html">
+                    외벽보수/방수(월터가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_3.html">
+                    바닥재
+                </a>
+            </li> -->
+        </ul>
+    </div>
+</li>
+<!-- <li>
+    <a href="">
+        AI 진단
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="">
+                    에어레카
+                </a>
+            </li>
+        </ul>
+    </div>
+</li> -->
+<li>
+    <a href="../contact/download.html">
+        시공문의
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../contact/download.html">
+                    다운로드
+                </a>
+            </li>
+            <!-- <li>
+                <a href="../contact/proposal.html">
+                    제안서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/specifications.html">
+                    시방서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/catalog.html">
+                    카달로그
+                </a>
+            </li> -->
+            <li>
+                <a href="../contact/faq.html">
+                    자주묻는질문
+                </a>
+            </li>
+            <li>
+                <a href="../contact/inquiry.html">
+                    견적문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../about/ceo.html">
+        회사소개
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../about/ceo.html">
+                    CEO 인사말
+                </a>
+            </li>
+            <li>
+                <a href="../about/company.html">
+                    회사소개
+                </a>
+            </li>
+            <li>
+                <a href="../about/history.html">
+                    연혁
+                </a>
+            </li>
+            <li>
+                <a href="../about/vision.html">
+                    회사비전
+                </a>
+            </li>
+            <li>
+                <a href="../about/esg.html">
+                    ESG 경영
+                </a>
+            </li>
+            <li>
+                <a href="../about/vr.html">
+                    회사VR
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../partner/list.html">
+        협력기업
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../partner/list.html">
+                    협약사 리스트
+                </a>
+            </li>
+            <li>
+                <a href="../partner/inquiry.html">
+                    협약 문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="news.html">
+        소식
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="news.html">
+                    소식
+                </a>
+            </li>
+            <li>
+                <a href="list_gallery.html">
+                    언론보도
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>        </ul>
+        <div class="button_wrap">
+            <a href="">펜테크 스토어</a>
+        </div>
+    </div>
+</aside>    </header>
+<main id="sub_page" class="news board_detail">
+    <section class="s01">
+        <div class="bg"><img loading="lazy" src="../../images/news/gallery/s01_bg.webp" alt=""></div>
+        <article>
+            <div class="wrap">
+                <div class="title_wrap">
+                    <h2>
+                        소식
+                    </h2>
+                </div>
+            </div>
+            <div class="path_wrap">
+                <div class="home">
+    <a href="../main/index.html">
+        <img src="../../images/common/home_icon.webp" alt="">
+    </a>
+</div>
+<div class="menu_wrap">
+    <div class="menu">
+        <div class="current">
+            <span>
+                소식            </span>
+            <div class="arrow">
+                <svg width="9" height="5" viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.5 0.5L4.5 4.5L8.5 0.5" stroke="white" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </div>
+        </div>
+        <div class="sub_menu">
+            <ul>
+                <li>
+                    <a href="../technology/list.html">
+                        기술공법
+                    </a>
+                </li>
+                <li>
+                    <a href="../example/list_gallery.html">
+                        시공사례
+                    </a>
+                </li>
+                <!-- <li>
+                    <a href="#;">
+                        AI 진단
+                    </a>
+                </li> -->
+                <li>
+                    <a href="../contact/proposal.html">
+                        시공문의
+                    </a>
+                </li>
+                <li>
+                    <a href="../about/ceo.html">
+                        회사소개
+                    </a>
+                </li>
+                <li>
+                    <a href="../partner/list.html">
+                        협력기업
+                    </a>
+                </li>
+                <li>
+                    <a href="news.html">
+                        소식
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="menu">
+        <div class="current">
+            <span>
+                            </span>
+            <div class="arrow">
+                <svg width="9" height="5" viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.5 0.5L4.5 4.5L8.5 0.5" stroke="white" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </div>
+        </div>
+        <div class="sub_menu">
+            <ul>
+                                    <li>
+                        <a href="news.html">
+                            소식
+                        </a>
+                    </li>
+                    <li>
+                        <a href="list_gallery.html">
+                            언론보도
+                        </a>
+                    </li>
+                            </ul>
+        </div>
+    </div>
+</div>            </div>
+        </article>
+    </section>
+    <section class="s02">
+        <article>
+            <div class="wrap">
+                <div class="title ver2" data-aos="fade">
+                    <h2>
+                        <div class="icon_wrap">
+                            <img src="../../images/technology/technology_logo.svg" alt=""/>
+                        </div>
+                        언론보도
+                    </h2>
+                </div>
+                <div class="title_wrap mb" data-aos="fade">
+                    <div class="marker">
+                        NEWS
+                    </div>
+                    <h2>
+                        공식 보도를 통해 만나는 펜테크의 소식
+                    </h2>
+                </div>
+                <div class="content" data-aos="fade">
+                    <div class="board_title">
+                        <p>
+                            [아파트관리신문] 공동주택도 드론이 대세... 펜테크 에어레카 핵심 특허 등록                        </p>
+                        <div class="date">
+                            2026.07.16                        </div>
+                    </div>
+                    <div class="desc">
+                        <h4 class="subheading" style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);border-left:3px solid rgb(174, 174, 174);box-sizing:inherit;color:rgb(30, 30, 30);display:block;font-family:&quot;Spoqa Han Sans Neo&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Helvetica Neue&quot;, Roboto, &quot;Noto Sans KR&quot;, &quot;Malgun Gothic&quot;, dotum, Arial, sans-serif;font-size:1.25rem;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:500;letter-spacing:-0.025em;line-height:1.25;margin:0px 0px 1.875rem;orphans:2;overflow-wrap:break-word;padding:0px 0px 0px 0.75rem;text-align:left;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-rendering:optimizelegibility;text-transform:none;white-space:normal;widows:2;word-break:normal;word-spacing:0px;">AI드론이 균열 정밀 분석<br>진단 보고서 자동 작성까지</h4><article class="article-veiw-body view-page font-size17" style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);box-sizing:inherit;color:rgb(30, 30, 30);display:block;font-family:&quot;Spoqa Han Sans Neo&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Helvetica Neue&quot;, Roboto, &quot;Noto Sans KR&quot;, &quot;Malgun Gothic&quot;, dotum, Arial, sans-serif;font-size:1.125rem;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;margin-bottom:5rem;orphans:2;text-align:left;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;" id="article-view-content-div" itemprop="articleBody"><div style="box-sizing:inherit;margin:0px;padding:0px;text-align:center;"><figure class="image photo-layout photo_46778 float-center bigsize" style="box-sizing:inherit;cursor:pointer;display:inline-block;float:none !important;margin:0px auto 1rem;max-width:960px;position:relative;text-align:center;" data-idxno="46778" data-type="photo"><img style="border-style:none;box-sizing:inherit;display:inline-block;height:auto;max-width:100%;vertical-align:middle;" src="https://cdn.aptn.co.kr/news/photo/202607/112462_46778_4950.jpg" alt="드론을 활용해 아파트 외벽 균열을 진단하고 있는 모습 [사진=펜테크]"><figcaption style="box-sizing:inherit;color:rgb(119, 119, 119);display:block;font-size:0.8125rem;font-weight:400;line-height:1.625;margin-top:0.75rem;padding:0px 0.625rem;text-align:left;">드론을 활용해 아파트 외벽 균열을 진단하고 있는 모습 [사진=펜테크]</figcaption></figure></div><p style="box-sizing:inherit;color:rgb(0, 0, 0);font-family:Inter, &quot;Spoqa Han Sans Neo&quot;, sans-serif;font-size:inherit;font-weight:400;letter-spacing:-0.3px;line-height:32.4px;margin:1.25em 0px 1em;overflow-wrap:break-word;padding:0px;text-align:justify;text-rendering:optimizelegibility;word-break:normal;">[아파트관리신문=김선형 기자] 건축물 유지관리 전문기업 ㈜펜테크는 AI 기반 외벽 진단 플랫폼 ‘에어레카(AIREKA)’의 핵심 특허 등록을 완료했다고 밝혔다.</p><p style="box-sizing:inherit;color:rgb(0, 0, 0);font-family:Inter, &quot;Spoqa Han Sans Neo&quot;, sans-serif;font-size:inherit;font-weight:400;letter-spacing:-0.3px;line-height:32.4px;margin:0px 0px 1em;overflow-wrap:break-word;padding:0px;text-align:justify;text-rendering:optimizelegibility;word-break:normal;">에어레카는 드론이 공동주택 외벽을 촬영한 후 AI가 균열의 위치와 폭, 길이, 좌표를 정밀 분석하고 이를 정량 데이터와 진단 보고서로 제공하는 디지털 유지관리 플랫폼이다. AI가 객관적인 기준에 따라 외벽 상태를 기록하고 관리할 수 있다. 관리사무소는 균열이 실제로 보수됐는지, 추가 보수가 필요한 구간은 어디인지를 데이터로 확인할 수 있으며 시공사와 협의 과정에서도 확인한 자료를 근거로 활용할 수 있다.</p><div style="box-sizing:inherit;margin:0px;padding:0px;text-align:center;"><figure class="image photo-layout photo_46779 float-center bigsize" style="box-sizing:inherit;cursor:pointer;display:inline-block;float:none !important;margin:0px auto 1rem;max-width:960px;position:relative;text-align:center;" data-idxno="46779" data-type="photo"><img style="border-style:none;box-sizing:inherit;display:inline-block;height:auto;max-width:100%;vertical-align:middle;" src="https://cdn.aptn.co.kr/news/photo/202607/112462_46779_5227.jpg" alt="에어레카 시연.  AI가 외벽 균열의 위치와 폭, 길이, 좌표를 정밀 분석해 진단 보고서도 자동으로 작성해 준다. [사진=펜테크]"><figcaption style="box-sizing:inherit;color:rgb(119, 119, 119);display:block;font-size:0.8125rem;font-weight:400;line-height:1.625;margin-top:0.75rem;padding:0px 0.625rem;text-align:left;">에어레카 시연. AI가 외벽 균열의 위치와 폭, 길이, 좌표를 정밀 분석해 진단 보고서도 자동으로 작성해 준다. [사진=펜테크]</figcaption></figure></div><p style="box-sizing:inherit;color:rgb(0, 0, 0);font-family:Inter, &quot;Spoqa Han Sans Neo&quot;, sans-serif;font-size:inherit;font-weight:400;letter-spacing:-0.3px;line-height:32.4px;margin:1.25em 0px 1em;overflow-wrap:break-word;padding:0px;text-align:inherit;text-rendering:optimizelegibility;word-break:normal;">또한 AI가 진단 보고서를 자동으로 작성해 준다. 이를 통해 관리사무소는 업무 시간을 대폭 줄일 수 있다. 그리고 표준화된 양식에 따라 작성된 진단 보고서를 통해 외벽 공사 관리 이력을 체계적으로 정리해서 보관할 수 있다.</p><p style="box-sizing:inherit;color:rgb(0, 0, 0);font-family:Inter, &quot;Spoqa Han Sans Neo&quot;, sans-serif;font-size:inherit;font-weight:400;letter-spacing:-0.3px;line-height:32.4px;margin:0px 0px 1em;overflow-wrap:break-word;padding:0px;text-align:justify;text-rendering:optimizelegibility;word-break:normal;">이번 특허는 드론 촬영, AI 기반 균열 분석, 정량 데이터 생성, 시공 전후 비교 검증까지 이어지는 에어레카의 전체 운영 프로세스를 포함하는 기반 특허다. 펜테크가 기술 개발을 주도했으며 AI 플랫폼 전문기업 ㈜넥스비전랩, 상명대학교와 인하대학교 연구진이 공동 기술 개발 및 특허 개발에 참여했다. 현재 AI 분석 기술과 결함 정보를 유지하는 3차원 모델링 기술 등 후속 특허 심사도 진행되고 있다.</p><div class="ad-template" style="box-sizing:inherit;clear:both;display:block;margin:auto;padding:0px;position:relative;z-index:1;" id="AD165155408274"><div class="col" style="box-sizing:inherit;margin:0px;padding:0px;text-align:center;"><div class="ad-view" style="box-sizing:inherit;margin:0px;padding:0px;position:relative;">&nbsp;</div></div></div><p style="box-sizing:inherit;color:rgb(0, 0, 0);font-family:Inter, &quot;Spoqa Han Sans Neo&quot;, sans-serif;font-size:inherit;font-weight:400;letter-spacing:-0.3px;line-height:32.4px;margin:0px 0px 1em;overflow-wrap:break-word;padding:0px;text-align:justify;text-rendering:optimizelegibility;word-break:normal;">펜테크 관계자는 “에어레카가 적용된 실제 공동주택 현장에서 많은 분들이 ‘시공 전후를 같은 기준으로 비교할 수 있어 설명이 쉬워졌다’, ‘보고서가 표준화돼 관리 업무 효율이 높아졌다’, ‘민원 대응과 시공 품질 확인에 실질적인 도움이 된다’며 매우 긍정적인 평가를 보여주고 있다”고 밝혔다.</p><p style="box-sizing:inherit;color:rgb(0, 0, 0);font-family:Inter, &quot;Spoqa Han Sans Neo&quot;, sans-serif;font-size:inherit;font-weight:400;letter-spacing:-0.3px;line-height:32.4px;margin:0px 0px 1em;overflow-wrap:break-word;padding:0px;text-align:justify;text-rendering:optimizelegibility;word-break:normal;">김진수 펜테크 대표이사는 “관리사무소장에게 가장 필요한 것은 신뢰할 수 있는 관리 근거”라며 “에어레카는 외벽 상태를 객관적인 데이터로 기록하고 시공 결과까지 동일 기준으로 검증해 모두가 신뢰할 수 있는 객관적인 근거를 제시함으로써 관리 업무의 효율성과 투명성을 높인다”고 전했다.</p></article>                        <!-- <div class="img_wrap" style="text-align: center;"><img src="../../images/news/gallery/detail_img.webp" alt=""></div><br />
+                        <br />
+                        <p>
+                            건축물 유지관리 전문 기업 ㈜펜테크(대표 김진수)가 AI 기술기업 ㈜넥스비전랩(대표 김성한)과의 협력을 통해 아파트 외벽 누수 및 균열을 즉시 진단하는 솔루션 ‘AIREKA(에어레카)’를 공식 선보였다. AIREKA는 기존 육안 점검의 한계를 뛰어넘어 정확한 데이터 기반의 유지관리를 가능하게 하며, 노후 건축물 증가에 따른 아파트 외벽 관리의 효율성과 투명성을 획기적으로 개선할 것으로 주목된다. <br />
+                            지난 12월 1일 광명 테이크호텔에서 진행된 기술 발표 행사에서는 ㈜펜테크의 AIREKA 진단 솔루션이 최초 공개되어 참석자들의 이목이 집중되었다. 그동안 아파트 외벽 관리는 고층 점검의 어려움과 육안 점검의 부정확성으로 인해 누수나 균열 발생 시 정확한 원인 규명이 어려웠다. 이로 인해 시공업체와 공사 범위 및 비용에 대한 의견 차이가 반복되는 문제점이 상존했던 만큼, 이날 공개된 드론 촬영 영상과 AI 분석 화면은 고질적인 외벽 관리 문제에 대한 혁신적인 해법으로 기대를 모았다.
+                        </p> -->
+                    </div>
+                                        <div class="controls">
+                        <div class="prev">
+                            <a href="detail__id_414.html">
+                                이전글
+                            </a>
+                        </div>
+                        <div class="button_wrap">
+                            <a href="list_gallery.html" class="submit_button">목록보기</a>
+                        </div>
+                        <div class="next">
+                            <a href="detail__id_412.html">
+                                다음글
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </section>
+</main>
+<footer id="footer">
+    <nav id="footer_wrap">
+        <div id="footer_left">
+            <div class="logo"><a href="../main/index.html" title="홈 이동"><img src="../../images/common/logo_color.webp" alt="펜테크"></a></div>
+        </div>
+        <div id="footer_center">
+            <div class="address_wrap">
+                <address class="full">
+                    <div>
+                        <strong>
+                            본사 & 기업부설연구소
+                        </strong>
+                        <span>
+                            인천광역시 서해구 보도진로73번길 10
+                        </span>
+                    </div>
+                    <div>
+                        <strong>
+                            제2공장
+                        </strong>
+                        <span>
+                            인천광역시 서해구 백범로810번길 27-1
+                        </span>
+                    </div>
+                    <div>
+                        <strong>
+                            고객문의
+                        </strong>
+                        <span>
+                            1599-7041
+                        </span>
+                    </div>
+                </address>
+            </div>
+            <div class="bottom_wrap">
+                <!-- <ul>
+                    <li>
+                        <a href="">
+                            개인정보처리방침
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            이용약관
+                        </a>
+                    </li>
+                </ul> -->
+                <div class="copyright">
+                    Copyright 펜테크. All rights reserved.
+                </div>
+            </div>
+        </div>
+        <div id="footer_right">
+            <ul class="sns">
+                <li>
+                    <a href="https://blog.naver.com/p5727804" target="_blank">
+                        <img src="../../images/common/blog.svg" alt="naver blog">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/@roofmanTV" target="_blank">
+                        <img src="../../images/common/youtube.svg" alt="youtube">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</footer>
+
+
+<script type="text/javascript" src="../js/jquery.min.js"></script>
+<script type="text/javascript" src="../js/swiper-bundle.min.js"></script>
+<script type="text/javascript" src="../js/jquery-ui.min.js"></script>
+<script type="text/javascript" src="../js/scrolloverflow.js"></script>
+<script type="text/javascript" src="../js/jquery.fullPage.js"></script>
+<script type="text/javascript" src="../js/gsap.min.js"></script>
+<script type="text/javascript" src="../js/ScrollTrigger.js"></script>
+<script type="text/javascript" src="../js/ScrollToPlugin.min.js"></script>
+<script type="text/javascript" src="../js/splide.min.js"></script>
+<script type="text/javascript" src="../js/splide-extension-auto-scroll.js"></script>
+<script type="text/javascript" src="../js/aos.min.js"></script>
+<script type="text/javascript" src="../js/lenis.min.js"></script>
+
+<script type="text/javascript" src="../js/ssh-function.js"></script>
+<script type="text/javascript" src="../js/index.js"></script>
+
+</body>
+
+</html>

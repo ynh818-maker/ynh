@@ -1,0 +1,2215 @@
+
+    <!DOCTYPE html>
+    <html lang="ko">
+
+    <head>
+        <title>펜테크</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="(주)펜테크 웹사이트">
+        <meta name="keywords" content="펜테크">
+        <meta name="author" content="CreativeAd CHANG">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="">
+        <link rel="icon" href="../../images/common/favicon_site.ico" type="image/x-icon">
+
+        <!-- Naver -->
+        <meta property="naver:title" content="펜테크">
+        <meta property="naver:description" content="(주)펜테크 웹사이트">
+        <meta property="naver:image" content="../../images/common/og_img_site.png">
+
+        <!-- Open Graph -->
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="ko_KR">
+        <meta property="og:url" content="">
+        <meta property="og:title" content="펜테크">
+        <meta property="og:description" content="(주)펜테크 웹사이트">
+        <meta property="og:image" content="../../images/common/og_img_site.png">
+
+        <!-- Twitter Card -->
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:title" content="펜테크">
+        <meta name="twitter:description" content="(주)펜테크 웹사이트">
+        <meta name="twitter:url" content="">
+        <meta name="twitter:image" content="../../images/common/og_img_site.png">
+
+        <!-- hreflang -->
+                    <link rel="alternate" href="../main/index.html" hreflang="ko" />
+                    <link rel="alternate" href="https://pentech.kr/eng/" hreflang="en" />
+                <link rel="alternate" href="https://pentech.kr/eng/" hreflang="x-default" />
+
+        <!-- JSON-LD -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Restaurant",
+                "name": "펜테크",
+                "description": "(주)펜테크 웹사이트",
+                "url": "",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressCountry": "KR",
+                    "addressLocality": "서울"
+                },
+                "openingHours": "Mo-Su 09:00-18:00"
+            }
+        </script>
+    <link rel="stylesheet" href="../css/style.css">
+<noscript><style>
+    header,
+    footer,
+    main {
+        display: none;
+    }
+</style>
+<div>
+    <style>
+        @keyframes fadeInBox {
+            0% {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes fadeInBg {
+            0% {
+                background-color: rgba(255, 255, 255, 0);
+            }
+
+            100% {
+                background-color: #fff;
+            }
+        }
+
+        .no-js-box {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            background-color: #fff;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 3%;
+            animation: fadeInBg 0.7s;
+
+            .no-js-message {
+                max-width: 600px;
+                margin: 80px auto;
+                padding: 50px 40px;
+                background: #fff;
+                border: 1px solid #e0e0e0;
+                border-radius: 12px;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+                text-align: center;
+                font-family: 'Pretendard', 'Malgun Gothic', Arial, sans-serif;
+                animation: fadeInBox 0.7s;
+
+                h2 {
+                    font-size: 1.3rem;
+                    color: #222;
+                    margin-bottom: 16px;
+                }
+
+                strong {
+                    color: #111;
+                }
+
+                p {
+                    font-size: 1rem;
+                    color: #666;
+                }
+
+                ul {
+                    margin-top: 24px;
+                    padding-left: 0;
+                    list-style: none;
+
+                    li {
+                        margin-bottom: 15px;
+                        font-size: 0.97rem;
+
+                        a {
+                            color: #1976d2;
+                            text-decoration: unset;
+                            position: relative;
+
+                            &::before {
+                                content: "";
+                                position: absolute;
+                                width: 0%;
+                                height: 1px;
+                                background-color: #1976d2;
+                                left: 0;
+                                bottom: -3px;
+                                transition: .3s;
+                            }
+
+                            &:hover::before {
+                                width: 100%;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </style>
+    <div class="no-js-box">
+        <div class="no-js-message">
+            <h2>현재 <strong>펜테크</strong> 사이트는 자바스크립트가 필요합니다.</h2>
+            <p>브라우저 설정에서 자바스크립트를 활성화 해주세요.</p>
+            <ul>
+                <li><a href="https://support.google.com/adsense/answer/12654?hl=ko" target="_blank" rel="noopener">Chrome에서 자바스크립트 활성화 방법</a></li>
+                <li><a href="https://support.microsoft.com/ko-kr/microsoft-edge/%EC%9B%B9-%EC%82%AC%EC%9D%B4%ED%8A%B8%EC%97%90%EC%84%9C-javascript-%ED%99%9C%EC%84%B1%ED%99%94-%ED%95%98%EA%B8%B0-0e3c2d4a-2c5e-4f7c-8f3e-5a9b7b6b2c69" target="_blank" rel="noopener">Edge에서 자바스크립트 활성화 방법</a></li>
+                <li><a href="https://support.apple.com/ko-kr/guide/safari/sfri11471/mac" target="_blank" rel="noopener">Safari에서 자바스크립트 활성화 방법</a></li>
+                <li><a href="https://support.mozilla.org/ko/kb/javascript-settings-for-interactive-web-pages" target="_blank" rel="noopener">Firefox에서 자바스크립트 활성화 방법</a></li>
+            </ul>
+        </div>
+    </div>
+</div></noscript>
+
+</head>
+<body>
+    <div id="cursor"><span></span></div>
+    <header id="header" class="active">
+        <nav id="header_wrap">
+            <div id="header_left">
+                <h1 class="logo">
+                    <a href="../main/index.html" title="홈 이동">
+                        <img src="../../images/common/logo_color.webp" alt="펜테크">
+                    </a>
+                </h1>
+            </div>
+            <ul id="gnb">
+                <li>
+    <a href="../technology/list_01.html">
+        기술공법
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../technology/list_01.html">
+                    루프가드 (지붕방수)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_02.html">
+                    월터가드 (외벽보수방수)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_03.html">
+                    펜터가드 (지하주차장 포장)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_04.html">
+                    로드가드 (미끄럼방지 포장)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_05.html">
+                    폴리우레아 (친환경 방수재)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/cert.html">
+                    특허 및 인증
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../example/list_gallery__bid_4.html">
+        시공사례
+    </a>
+    <div class="sub_menu">
+        <ul>
+                            <li>
+                    <a href="../example/list_gallery__bid_4.html">지붕방수(루프가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_5.html">외벽보수/방수(월터가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_6.html">바닥재</a>
+                </li>
+                        <!-- <li>
+                <a href="../example/list_gallery.html">
+                    지붕방수(루프가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_2.html">
+                    외벽보수/방수(월터가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_3.html">
+                    바닥재
+                </a>
+            </li> -->
+        </ul>
+    </div>
+</li>
+<!-- <li>
+    <a href="">
+        AI 진단
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="">
+                    에어레카
+                </a>
+            </li>
+        </ul>
+    </div>
+</li> -->
+<li>
+    <a href="../contact/download.html">
+        시공문의
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../contact/download.html">
+                    다운로드
+                </a>
+            </li>
+            <!-- <li>
+                <a href="../contact/proposal.html">
+                    제안서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/specifications.html">
+                    시방서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/catalog.html">
+                    카달로그
+                </a>
+            </li> -->
+            <li>
+                <a href="../contact/faq.html">
+                    자주묻는질문
+                </a>
+            </li>
+            <li>
+                <a href="../contact/inquiry.html">
+                    견적문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../about/ceo.html">
+        회사소개
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../about/ceo.html">
+                    CEO 인사말
+                </a>
+            </li>
+            <li>
+                <a href="../about/company.html">
+                    회사소개
+                </a>
+            </li>
+            <li>
+                <a href="../about/history.html">
+                    연혁
+                </a>
+            </li>
+            <li>
+                <a href="../about/vision.html">
+                    회사비전
+                </a>
+            </li>
+            <li>
+                <a href="../about/esg.html">
+                    ESG 경영
+                </a>
+            </li>
+            <li>
+                <a href="../about/vr.html">
+                    회사VR
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="list.html">
+        협력기업
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="list.html">
+                    협약사 리스트
+                </a>
+            </li>
+            <li>
+                <a href="inquiry.html">
+                    협약 문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../news/news.html">
+        소식
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../news/news.html">
+                    소식
+                </a>
+            </li>
+            <li>
+                <a href="../news/list_gallery.html">
+                    언론보도
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>            </ul>
+            <div id="header_right">
+                <div class="shop_button">
+                    <a href="">펜테크 스토어</a>
+                </div>
+                <div class="langauge_wrap">
+                    <ul>
+                        <li class="now">
+                            <a href="../main/index.html">
+                                KR
+                            </a>
+                        </li>
+                        <li class="">
+                            <a href="https://pentech.kr/eng/">
+                                EN
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <button id="menuicon" title="메뉴 열기">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="header_bg"></div>
+        <aside id="drawer">
+    <div class="drawer_wrap">
+        <ul class="gnb">
+            <li>
+    <a href="../technology/list_01.html">
+        기술공법
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../technology/list_01.html">
+                    루프가드 (지붕방수)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_02.html">
+                    월터가드 (외벽보수방수)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_03.html">
+                    펜터가드 (지하주차장 포장)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_04.html">
+                    로드가드 (미끄럼방지 포장)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/list_05.html">
+                    폴리우레아 (친환경 방수재)
+                </a>
+            </li>
+            <li>
+                <a href="../technology/cert.html">
+                    특허 및 인증
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../example/list_gallery__bid_4.html">
+        시공사례
+    </a>
+    <div class="sub_menu">
+        <ul>
+                            <li>
+                    <a href="../example/list_gallery__bid_4.html">지붕방수(루프가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_5.html">외벽보수/방수(월터가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_6.html">바닥재</a>
+                </li>
+                        <!-- <li>
+                <a href="../example/list_gallery.html">
+                    지붕방수(루프가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_2.html">
+                    외벽보수/방수(월터가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_3.html">
+                    바닥재
+                </a>
+            </li> -->
+        </ul>
+    </div>
+</li>
+<!-- <li>
+    <a href="">
+        AI 진단
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="">
+                    에어레카
+                </a>
+            </li>
+        </ul>
+    </div>
+</li> -->
+<li>
+    <a href="../contact/download.html">
+        시공문의
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../contact/download.html">
+                    다운로드
+                </a>
+            </li>
+            <!-- <li>
+                <a href="../contact/proposal.html">
+                    제안서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/specifications.html">
+                    시방서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/catalog.html">
+                    카달로그
+                </a>
+            </li> -->
+            <li>
+                <a href="../contact/faq.html">
+                    자주묻는질문
+                </a>
+            </li>
+            <li>
+                <a href="../contact/inquiry.html">
+                    견적문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../about/ceo.html">
+        회사소개
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../about/ceo.html">
+                    CEO 인사말
+                </a>
+            </li>
+            <li>
+                <a href="../about/company.html">
+                    회사소개
+                </a>
+            </li>
+            <li>
+                <a href="../about/history.html">
+                    연혁
+                </a>
+            </li>
+            <li>
+                <a href="../about/vision.html">
+                    회사비전
+                </a>
+            </li>
+            <li>
+                <a href="../about/esg.html">
+                    ESG 경영
+                </a>
+            </li>
+            <li>
+                <a href="../about/vr.html">
+                    회사VR
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="list.html">
+        협력기업
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="list.html">
+                    협약사 리스트
+                </a>
+            </li>
+            <li>
+                <a href="inquiry.html">
+                    협약 문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../news/news.html">
+        소식
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../news/news.html">
+                    소식
+                </a>
+            </li>
+            <li>
+                <a href="../news/list_gallery.html">
+                    언론보도
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>        </ul>
+        <div class="button_wrap">
+            <a href="">펜테크 스토어</a>
+        </div>
+    </div>
+</aside>    </header>
+<style>
+.excel_btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width:140px;
+    padding:0 20px;
+    background:#1d6f42;
+    color:#fff;
+    text-decoration:none;
+    border-radius:10px;
+    font-size:15px;
+}
+
+.excel_btn:hover{
+    background:#155734;
+    color:#fff;
+}
+</style>
+<main id="sub_page" class="partner board">
+    <section class="s01">
+        <div class="bg"><img loading="lazy" src="../../images/partner/s01_bg.webp" alt=""></div>
+        <article>
+            <div class="wrap">
+                <div class="title_wrap">
+                    <h2>
+                        협력기업
+                    </h2>
+                </div>
+            </div>
+            <div class="path_wrap">
+                <div class="home">
+    <a href="../main/index.html">
+        <img src="../../images/common/home_icon.webp" alt="">
+    </a>
+</div>
+<div class="menu_wrap">
+    <div class="menu">
+        <div class="current">
+            <span>
+                협력기업            </span>
+            <div class="arrow">
+                <svg width="9" height="5" viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.5 0.5L4.5 4.5L8.5 0.5" stroke="white" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </div>
+        </div>
+        <div class="sub_menu">
+            <ul>
+                <li>
+                    <a href="../technology/list.html">
+                        기술공법
+                    </a>
+                </li>
+                <li>
+                    <a href="../example/list_gallery.html">
+                        시공사례
+                    </a>
+                </li>
+                <!-- <li>
+                    <a href="#;">
+                        AI 진단
+                    </a>
+                </li> -->
+                <li>
+                    <a href="../contact/proposal.html">
+                        시공문의
+                    </a>
+                </li>
+                <li>
+                    <a href="../about/ceo.html">
+                        회사소개
+                    </a>
+                </li>
+                <li>
+                    <a href="list.html">
+                        협력기업
+                    </a>
+                </li>
+                <li>
+                    <a href="../news/news.html">
+                        소식
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="menu">
+        <div class="current">
+            <span>
+                협약사 리스트            </span>
+            <div class="arrow">
+                <svg width="9" height="5" viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.5 0.5L4.5 4.5L8.5 0.5" stroke="white" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </div>
+        </div>
+        <div class="sub_menu">
+            <ul>
+                                    <li>
+                        <a href="list.html">
+                            협약사 리스트
+                        </a>
+                    </li>
+                    <li>
+                        <a href="inquiry.html">
+                            협약 문의
+                        </a>
+                    </li>
+                            </ul>
+        </div>
+    </div>
+</div>            </div>
+        </article>
+    </section>
+        <section class="s02">
+        <article>
+            <div class="wrap">
+                <div class="title ver2" data-aos="fade">
+                    <h2>
+                        <div class="icon_wrap">
+                            <img src="../../images/technology/technology_logo.svg" alt=""/>
+                        </div>
+                        협약사 리스트
+                    </h2>
+                </div>
+                <div class="title_wrap mb" data-aos="fade">
+                    <div class="marker">
+                        Partner
+                    </div>
+                    <h2>
+                        함께 성장해온 <strong>펜테크의 협력 파트너들</strong>
+                    </h2>
+                </div>
+                <div class="search_form" data-aos="fade">
+                    <form action="">
+                        <div class="label_wrap">
+                            <label>
+                                <select name="s_key">
+                                    <option value="">선택</option>
+                                                                                <option value="서울" >
+                                                서울                                            </option>
+                                                                                <option value="인천" >
+                                                인천                                            </option>
+                                                                                <option value="대전" >
+                                                대전                                            </option>
+                                                                                <option value="대구" >
+                                                대구                                            </option>
+                                                                                <option value="울산" >
+                                                울산                                            </option>
+                                                                                <option value="부산" >
+                                                부산                                            </option>
+                                                                                <option value="충청북도" >
+                                                충청북도                                            </option>
+                                                                                <option value="충청남도" >
+                                                충청남도                                            </option>
+                                                                                <option value="경상북도" >
+                                                경상북도                                            </option>
+                                                                                <option value="경상남도" >
+                                                경상남도                                            </option>
+                                                                                <option value="전라북도" >
+                                                전라북도                                            </option>
+                                                                                <option value="경기도" >
+                                                경기도                                            </option>
+                                                                    </select>
+                            </label>
+                        </div>
+                        <div class="label_wrap">
+                            <label>
+                                <input type="search" name="s_value" id="" value=""  placeholder="검색어를 입력하세요">
+                            </label>
+                        </div>
+                        <div class="button_wrap">
+                            <button type="submit">검색</button>
+                        </div>
+                        <a href="https://pentech.kr/kor/partner/excel.php"
+                        class="excel_btn">
+                            엑셀 다운로드
+                        </a>
+                    </form>
+                </div>
+                <div class="table_wrap" data-lenis-prevent data-aos="fade">
+                    <table class="table_style">
+                        <thead>
+                            <tr>
+                                <th>
+                                    NO
+                                </th>
+                                <th>
+                                    지역
+                                </th>
+                                <th>
+                                    협약사명
+                                </th>
+                                <th>
+                                    전화번호
+                                </th>
+                                <th>
+                                    주소
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                                        <tr>
+                                <td>
+                                    1                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    (주)국제특수건설                                </td>
+                                                                <td>
+                                    <a href="tel:+8224561780">
+                                        02-456-1780                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 강서구 화곡로68길 82, 1203호(등촌동,강서아이티밸리)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    2                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    (주)명하씨앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:+82236628370">
+                                        02-3662-8370                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 강서구 마곡서로 152, 오비동9층915,916,917호 (마곡동,두산더랜드타워)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    3                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    (주)모아씨앤에스                                </td>
+                                                                <td>
+                                    <a href="tel:+82236650477">
+                                        02-3665-0477                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 강서구 공항대로 222, 1001호, (마곡동, 발산W타워)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    4                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    (주)부영씨엔씨                                </td>
+                                                                <td>
+                                    <a href="tel:+8224632646">
+                                        02-463-2646                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 광진구 뚝섬로 514, 2층(자양동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    5                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    ㈜성일피앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:+8224087282">
+                                        02-408-7282                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 송파구 동남로 18길 40,206호(가락동,프라자아파트상가)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    6                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    ㈜세진씨엔씨                                </td>
+                                                                <td>
+                                    <a href="tel:+8225735671">
+                                        02-573-5671                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 서초구 바우뫼로 101, 601호(양재동,경인프라자)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    7                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    ㈜원웅                                </td>
+                                                                <td>
+                                    <a href="tel:+82220582545">
+                                        02-2058-2545                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 서초구 바우뫼로 101, 201-3-3호(양재동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    8                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    ㈜윤산씨앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:+82257481278">
+                                        02-574-8127~8                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 강남구 논현로 12길 19-6, 4층(개포동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    9                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    ㈜이음건설                                </td>
+                                                                <td>
+                                    <a href="tel:+8223069993">
+                                        02-306-9993                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 강서구 공항대로 220, 10층 12호(마곡동, 우성에스비타워Ⅱ)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    10                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    ㈜적산건설                                </td>
+                                                                <td>
+                                    <a href="tel:+8224432127">
+                                        02-443-2127                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 송파구 새말로 157, 401호(문정동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    11                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    경창산업개발 주식회사                                </td>
+                                                                <td>
+                                    <a href="tel:+82220570176">
+                                        02-2057-0176                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 송파구 법원로9길,26, C동 1110호(문정동 , 에이치비지니스파크)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    12                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    새로이건설(주)                                </td>
+                                                                <td>
+                                    <a href="tel:+8225892633">
+                                        02-589-2633                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 송파구 위례서로 252,515호(거여동,유원플러스송파)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    13                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    석진건설㈜                                </td>
+                                                                <td>
+                                    <a href="tel:+82257190669">
+                                        02-571-9066~9                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 강남구 논현로 12길 19-6, 3층(개포동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    14                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    세일산업개발㈜                                </td>
+                                                                <td>
+                                    <a href="tel:+8223240812">
+                                        02-324-0812                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 마포구 월드컵로12길 10(서교동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    15                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    씨엔에스건설(주)                                </td>
+                                                                <td>
+                                    <a href="tel:+82280605945">
+                                        02-806-0594~5                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 금천구 시흥대로 97,301호(시흥동,시흥유통상가B지원상가)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    16                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    이루미건설 주식회사                                </td>
+                                                                <td>
+                                    <a href="tel:+8224333637">
+                                        02-433-3637                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 중랑구 봉화산로 234,3층 302호(신내동,한빛빌딩)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    17                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    주식회사 미르건설                                </td>
+                                                                <td>
+                                    <a href="tel:+8227909930">
+                                        02-790-9930                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 용산구 한강대로 62다길 20, 지층 비01호 (한강로1가 , 한강리버빌)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    18                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    주식회사 엘에스도장건설                                </td>
+                                                                <td>
+                                    <a href="tel:+82264013775">
+                                        02-6401-3775                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 강서구 마곡중앙5로 87,309호(마곡동,우성르보아투)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    19                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    주식회사 정광이엔씨                                </td>
+                                                                <td>
+                                    <a href="tel:+82234095400">
+                                        02-3409-5400                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 광진구 뚝섬로31길 11(자양동, 2층)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    20                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    주식회사 효성씨앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:+8224889108">
+                                        02-488-9108                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 강동구 고덕로 427, 상가동 202호(강일동, 고덕리엔파크2단지아파트)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    21                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    태원건설㈜                                </td>
+                                                                <td>
+                                    <a href="tel:+8224481613">
+                                        02-448-1613                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 송파구 동남로 4길 30(문정동, 2층)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    22                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    하나건설공사 주식회사                                </td>
+                                                                <td>
+                                    <a href="tel:+82226242000">
+                                        02-2624-2000                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 금천구 범안로 1130, 15층 1511-1호(가산동, 디지털엠파이어빌딩)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    23                                </td>
+                                <td>
+                                    서울                                </td>
+                                <td>
+                                    효원이엔씨㈜                                </td>
+                                                                <td>
+                                    <a href="tel:+8224028065">
+                                        02-402-8065                                    </a>
+                                </td>
+                                <td class="left">
+                                    서울특별시 송파구 동남로 4길 27, 2층(문정동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    24                                </td>
+                                <td>
+                                    인천                                </td>
+                                <td>
+                                    ㈜서전이엔씨                                </td>
+                                                                <td>
+                                    <a href="tel:0325718958">
+                                        032-571-8958                                    </a>
+                                </td>
+                                <td class="left">
+                                    인천광역시 동구 방축로37번길 30, 2동 208호·209호(송현동, 인천산업용품유통단지)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    25                                </td>
+                                <td>
+                                    인천                                </td>
+                                <td>
+                                    ㈜수산기업                                </td>
+                                                                <td>
+                                    <a href="tel:0324642754">
+                                        032-464-2754                                    </a>
+                                </td>
+                                <td class="left">
+                                    인천광역시 남동구 호구포로 888번길 13(간석동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    26                                </td>
+                                <td>
+                                    인천                                </td>
+                                <td>
+                                    ㈜씨케이건설                                </td>
+                                                                <td>
+                                    <a href="tel:0323289747">
+                                        032-328-9747                                    </a>
+                                </td>
+                                <td class="left">
+                                    인천광역시 계양구 주부토로 426번길 18(작전동, 3층)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    27                                </td>
+                                <td>
+                                    인천                                </td>
+                                <td>
+                                    삼정아이엔지건설㈜                                </td>
+                                                                <td>
+                                    <a href="tel:0322083119">
+                                        032-208-3119                                    </a>
+                                </td>
+                                <td class="left">
+                                    인천광역시 계양구 까치말로6번길 7, 301호(작전동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    28                                </td>
+                                <td>
+                                    인천                                </td>
+                                <td>
+                                    주식회사 본이앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:0325613540">
+                                        032-561-3540                                    </a>
+                                </td>
+                                <td class="left">
+                                    인천광역시 서구 단봉로 148, 201호·202호(오류동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    29                                </td>
+                                <td>
+                                    인천                                </td>
+                                <td>
+                                    주식회사 정문씨앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:0326113449">
+                                        032-611-3449                                    </a>
+                                </td>
+                                <td class="left">
+                                    인천광역시 서구 가정로37번길 33, 제에이동 제1층 108-1호(가좌동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    30                                </td>
+                                <td>
+                                    인천                                </td>
+                                <td>
+                                    지유건 주식회사                                </td>
+                                                                <td>
+                                    <a href="tel:0325479771">
+                                        032-547-9771                                    </a>
+                                </td>
+                                <td class="left">
+                                    인천광역시 계양구 주부토로 426번길 18(작전동, 3층)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    31                                </td>
+                                <td>
+                                    대전                                </td>
+                                <td>
+                                    ㈜아트텍                                </td>
+                                                                <td>
+                                    <a href="tel:0425437707">
+                                        042-543-7707                                    </a>
+                                </td>
+                                <td class="left">
+                                    대전광역시 서구 용소로 46번길 39, 1층(도안동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    32                                </td>
+                                <td>
+                                    대전                                </td>
+                                <td>
+                                    신한건설산업㈜                                </td>
+                                                                <td>
+                                    <a href="tel:0424877704">
+                                        042-487-7704                                    </a>
+                                </td>
+                                <td class="left">
+                                    대전광역시 유성구 장대로80번길 62, 102(장대동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    33                                </td>
+                                <td>
+                                    대전                                </td>
+                                <td>
+                                    하린이앤씨주식회사                                </td>
+                                                                <td>
+                                    <a href="tel:0424838815">
+                                        042-483-8815                                    </a>
+                                </td>
+                                <td class="left">
+                                    대전광역시 서구 대덕대로 325,5층 533호(월평동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    34                                </td>
+                                <td>
+                                    대구                                </td>
+                                <td>
+                                    ㈜미화건설                                </td>
+                                                                <td>
+                                    <a href="tel:05393911645">
+                                        053-939-1164~5                                    </a>
+                                </td>
+                                <td class="left">
+                                    대구광역시 수성구 국채보상로 1044(만촌동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    35                                </td>
+                                <td>
+                                    대구                                </td>
+                                <td>
+                                    (주)예화건설                                </td>
+                                                                <td>
+                                    <a href="tel:0532907875">
+                                        053-290-7875                                    </a>
+                                </td>
+                                <td class="left">
+                                    대구광역시 달서구 상인서로 10길42(상인동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    36                                </td>
+                                <td>
+                                    대구                                </td>
+                                <td>
+                                    (주)이두건설                                </td>
+                                                                <td>
+                                    <a href="tel:0536515008">
+                                        053-651-5008                                    </a>
+                                </td>
+                                <td class="left">
+                                    대구광역시 달서구 월배로 439(송현동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    37                                </td>
+                                <td>
+                                    대구                                </td>
+                                <td>
+                                    주식회사 제이비이엔씨                                </td>
+                                                                <td>
+                                    <a href="tel:0537656404">
+                                        053-765-6404                                    </a>
+                                </td>
+                                <td class="left">
+                                    대구광역시 수성구 들안로 219, 2층                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    38                                </td>
+                                <td>
+                                    울산                                </td>
+                                <td>
+                                    ㈜일진건설                                </td>
+                                                                <td>
+                                    <a href="tel:0522510488">
+                                        052-251-0488                                    </a>
+                                </td>
+                                <td class="left">
+                                    울산광역시 중구 병영16길 4(동동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    39                                </td>
+                                <td>
+                                    부산                                </td>
+                                <td>
+                                    ㈜건양산업                                </td>
+                                                                <td>
+                                    <a href="tel:0512067349">
+                                        051-206-7349                                    </a>
+                                </td>
+                                <td class="left">
+                                    부산광역시 사하구 하단동 1157-7 리버타운 301                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    40                                </td>
+                                <td>
+                                    부산                                </td>
+                                <td>
+                                    ㈜삼강기업                                </td>
+                                                                <td>
+                                    <a href="tel:0517141888">
+                                        051-714-1888                                    </a>
+                                </td>
+                                <td class="left">
+                                    부산광역시 연제구 월드컵대로58번길 15(연산동, 2층)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    41                                </td>
+                                <td>
+                                    부산                                </td>
+                                <td>
+                                    ㈜은화                                </td>
+                                                                <td>
+                                    <a href="tel:0515184216">
+                                        051-518-4216                                    </a>
+                                </td>
+                                <td class="left">
+                                    부산광역시 금정구 중앙대로 1600, 101호(부곡동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    42                                </td>
+                                <td>
+                                    부산                                </td>
+                                <td>
+                                    (주)일성기업                                </td>
+                                                                <td>
+                                    <a href="tel:0515260667">
+                                        051-526-0667                                    </a>
+                                </td>
+                                <td class="left">
+                                    부산광역시 동래구 반송로 317                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    43                                </td>
+                                <td>
+                                    부산                                </td>
+                                <td>
+                                    (주)통영산업건설                                </td>
+                                                                <td>
+                                    <a href="tel:0515271815">
+                                        051-527-1815                                    </a>
+                                </td>
+                                <td class="left">
+                                    부산광역시 금정구 반송로483(금사동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    44                                </td>
+                                <td>
+                                    부산                                </td>
+                                <td>
+                                    ㈜흥산건설산업                                </td>
+                                                                <td>
+                                    <a href="tel:0518047277">
+                                        051-804-7277                                    </a>
+                                </td>
+                                <td class="left">
+                                    부산광역시 부산진구 성지로137번길 25(초읍동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    45                                </td>
+                                <td>
+                                    부산                                </td>
+                                <td>
+                                    건진개발㈜                                </td>
+                                                                <td>
+                                    <a href="tel:05130164767">
+                                        051-301-6476~7                                    </a>
+                                </td>
+                                <td class="left">
+                                    부산광역시 사상구 백양대로 955-29(모라동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    46                                </td>
+                                <td>
+                                    부산                                </td>
+                                <td>
+                                    주식회사 서한기업                                </td>
+                                                                <td>
+                                    <a href="tel:0515147787">
+                                        051-514-7787                                    </a>
+                                </td>
+                                <td class="left">
+                                    부산광역시 금정구 장전동 60-7                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    47                                </td>
+                                <td>
+                                    부산                                </td>
+                                <td>
+                                    주식회사 조광피엔텍                                </td>
+                                                                <td>
+                                    <a href="tel:0513157709">
+                                        051-315-7709                                    </a>
+                                </td>
+                                <td class="left">
+                                    부산광역시 사상구 장인로 7(감전동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    48                                </td>
+                                <td>
+                                    부산                                </td>
+                                <td>
+                                    희민건설주식회사                                </td>
+                                                                <td>
+                                    <a href="tel:0516275233">
+                                        051-627-5233                                    </a>
+                                </td>
+                                <td class="left">
+                                    부산광역시 수영구 수미로 59, 4층(망미동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    49                                </td>
+                                <td>
+                                    충청북도                                </td>
+                                <td>
+                                    ㈜대림기업                                </td>
+                                                                <td>
+                                    <a href="tel:0432167177">
+                                        043-216-7177                                    </a>
+                                </td>
+                                <td class="left">
+                                    충청북도 청주시 청원구 충청대로115번길 37-2(율량동, 대림기업)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    50                                </td>
+                                <td>
+                                    충청북도                                </td>
+                                <td>
+                                    로토텍다이아몬드㈜                                </td>
+                                                                <td>
+                                    <a href="tel:0437160116">
+                                        043-716-0116                                    </a>
+                                </td>
+                                <td class="left">
+                                    충청북도 청주시 흥덕구 서현북로 42, 3층(가경동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    51                                </td>
+                                <td>
+                                    충청북도                                </td>
+                                <td>
+                                    상연토건㈜                                </td>
+                                                                <td>
+                                    <a href="tel:0432664480">
+                                        043-266-4480                                    </a>
+                                </td>
+                                <td class="left">
+                                    충청북도 단양군 매포읍 단양로 1921                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    52                                </td>
+                                <td>
+                                    충청북도                                </td>
+                                <td>
+                                    주식회사 금도                                </td>
+                                                                <td>
+                                    <a href="tel:0432221815">
+                                        043-222-1815                                    </a>
+                                </td>
+                                <td class="left">
+                                    충청북도 청주시 흥덕구 원터로 13-15(송절동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    53                                </td>
+                                <td>
+                                    충청남도                                </td>
+                                <td>
+                                    (주)기림이앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:0415531747">
+                                        041-553-1747                                    </a>
+                                </td>
+                                <td class="left">
+                                    충청남도 천안시 동남구 청수14로60,701호(청당동,서미법조타워)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    54                                </td>
+                                <td>
+                                    충청남도                                </td>
+                                <td>
+                                    ㈜도원씨엔씨                                </td>
+                                                                <td>
+                                    <a href="tel:0415545644">
+                                        041-554-5644                                    </a>
+                                </td>
+                                <td class="left">
+                                    충청남도 천안시 동남구 천안천10길 47, 1층 101호(신부동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    55                                </td>
+                                <td>
+                                    충청남도                                </td>
+                                <td>
+                                    알지씨앤씨(주)                                </td>
+                                                                <td>
+                                    <a href="tel:0415855545">
+                                        041-585-5545                                    </a>
+                                </td>
+                                <td class="left">
+                                    충청남도 천안시 서북구 성거읍 신월소우길 324-26,2층                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    56                                </td>
+                                <td>
+                                    충청남도                                </td>
+                                <td>
+                                    제일특수케미칼㈜                                </td>
+                                                                <td>
+                                    <a href="tel:0415767904">
+                                        041-576-7904                                    </a>
+                                </td>
+                                <td class="left">
+                                    충청남도 천안시 동남구 개목8길 5(봉명동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    57                                </td>
+                                <td>
+                                    충청남도                                </td>
+                                <td>
+                                    주식회사 에이원건설                                </td>
+                                                                <td>
+                                    <a href="tel:0415661501">
+                                        041-566-1501                                    </a>
+                                </td>
+                                <td class="left">
+                                    충청남도 천안시 서북구 모시1길 52-1(업성동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    58                                </td>
+                                <td>
+                                    충청남도                                </td>
+                                <td>
+                                    주식회사 채우건설                                </td>
+                                                                <td>
+                                    <a href="tel:0415662646">
+                                        041-566-2646                                    </a>
+                                </td>
+                                <td class="left">
+                                    충청남도 천안시 동남구 통정10로 32, 301호(신방동, 명인빌딩)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    59                                </td>
+                                <td>
+                                    경상북도                                </td>
+                                <td>
+                                    주식회사 에스비건설                                </td>
+                                                                <td>
+                                    <a href="tel:0547446030">
+                                        054-744-6030                                    </a>
+                                </td>
+                                <td class="left">
+                                    경상북도 경주시 대경로 4634(율동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    60                                </td>
+                                <td>
+                                    경상북도                                </td>
+                                <td>
+                                    주식회사 행복을주는사람들                                </td>
+                                                                <td>
+                                    <a href="tel:0544719801">
+                                        054-471-9801                                    </a>
+                                </td>
+                                <td class="left">
+                                    경상북도 구미시 인동 13길 8-4,3층 302호(인의동,무선빌딩)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    61                                </td>
+                                <td>
+                                    경상남도                                </td>
+                                <td>
+                                    ㈜은성이엔씨                                </td>
+                                                                <td>
+                                    <a href="tel:0552247703">
+                                        055-224-7703                                    </a>
+                                </td>
+                                <td class="left">
+                                    경상남도 창원시 마산회원구 합성남3길 21, KS빌딩 405호                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    62                                </td>
+                                <td>
+                                    경상남도                                </td>
+                                <td>
+                                    유현건설 주식회사                                </td>
+                                                                <td>
+                                    <a href="tel:0553222477">
+                                        055-322-2477                                    </a>
+                                </td>
+                                <td class="left">
+                                    경상남도 김해시 김해대로 2285(봉황동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    63                                </td>
+                                <td>
+                                    경상남도                                </td>
+                                <td>
+                                    주식회사 경성기업                                </td>
+                                                                <td>
+                                    <a href="tel:0552617704">
+                                        055-261-7704                                    </a>
+                                </td>
+                                <td class="left">
+                                    경상남도 창원시 의창구 신월로 42, 427호(신월동, 토월복합상가)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    64                                </td>
+                                <td>
+                                    경상남도                                </td>
+                                <td>
+                                    주식회사 금환기업                                </td>
+                                                                <td>
+                                    <a href="tel:05571476178">
+                                        055-714-7617~8                                    </a>
+                                </td>
+                                <td class="left">
+                                    경상남도 창원시 성산구 중앙대로 77, 7층 707호 (중앙동, 동성올림픽타운)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    65                                </td>
+                                <td>
+                                    경상남도                                </td>
+                                <td>
+                                    주식회사 덕경                                </td>
+                                                                <td>
+                                    <a href="tel:0557440477">
+                                        055-744-0477                                    </a>
+                                </td>
+                                <td class="left">
+                                    경상남도 진주시 돗골로20번길 21(상평동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    66                                </td>
+                                <td>
+                                    경상남도                                </td>
+                                <td>
+                                    주식회사 케이원씨앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:0552518120">
+                                        055-251-8120                                    </a>
+                                </td>
+                                <td class="left">
+                                    경상남도 창원시 의창구 평산로 159번길 3,2층 201호(서상동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    67                                </td>
+                                <td>
+                                    경상남도                                </td>
+                                <td>
+                                    주식회사 화옥산업                                </td>
+                                                                <td>
+                                    <a href="tel:0555457435">
+                                        055-545-7435                                    </a>
+                                </td>
+                                <td class="left">
+                                    경상남도 창원시진해구 경화동 32-1, 한빛프라자상가 101호                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    68                                </td>
+                                <td>
+                                    경상남도                                </td>
+                                <td>
+                                    케이.비건설㈜                                </td>
+                                                                <td>
+                                    <a href="tel:0552529720">
+                                        055-252-9720                                    </a>
+                                </td>
+                                <td class="left">
+                                    경상남도 창원시 마산회원구 내서읍 중리상곡로136, 상가동 405호(동신2차아파트)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    69                                </td>
+                                <td>
+                                    전라북도                                </td>
+                                <td>
+                                    (주)남성이앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:0632126208">
+                                        063-212-6208                                    </a>
+                                </td>
+                                <td class="left">
+                                    전라북도 전주시 덕진구 팔복로 115 (팔복동2가)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    70                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    (주)경하이앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:0313156358">
+                                        031-315-6358                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 시흥시 은계호수로 49,2095호(은행동,시흥 센트럴돔 그랑트리 캐슬)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    71                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    (주)뉴영진                                </td>
+                                                                <td>
+                                    <a href="tel:0316545658">
+                                        031-654-5658                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 평택시 평남로 238(통복동,(1층))                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    72                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    (주)대성이앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:0314037111">
+                                        031-403-7111                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 시흥시 수풀안길 9-36, 922호(조남동,케이엠텍지식산업센터)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    73                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    ㈜레인보우테크                                </td>
+                                                                <td>
+                                    <a href="tel:0317037929">
+                                        031-703-7929                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 성남시 중원구 사기막골로 99, 비동 1005·1006호 (상대원동, 센트럴비즈타워2차)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    74                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    (주)신현공사                                </td>
+                                                                <td>
+                                    <a href="tel:0313488471">
+                                        031-348-8471                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 안양시 동안구 동편로 6, 306호(관양동,스마트프라자)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    75                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    (주)에스엠에이                                </td>
+                                                                <td>
+                                    <a href="tel:0326678246">
+                                        032-667-8246                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 부천시 경인로 141, 4층(송내동,국일빌딩)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    76                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    ㈜용우테크                                </td>
+                                                                <td>
+                                    <a href="tel:0317599906">
+                                        031-759-9906                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 시흥시 서울대학로278번길 34, 5층 524호(배곧동, 시흥배곧아브뉴프랑 센트럴 옐로우)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    77                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    ㈜지호건설                                </td>
+                                                                <td>
+                                    <a href="tel:0313653126">
+                                        031-365-3126                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 시흥시 수인로 3335번길 20(신천동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    78                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    (주)효덕산업                                </td>
+                                                                <td>
+                                    <a href="tel:0315211801">
+                                        031-521-1801                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 남양주시 가운로1길7,2층 201호(다산동,아인스빌)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    79                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    금정산업㈜                                </td>
+                                                                <td>
+                                    <a href="tel:0319962052">
+                                        031-996-2052                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 김포시 북변로16번길 24, 3층(북변동,영진빌딩)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    80                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    신화건설㈜                                </td>
+                                                                <td>
+                                    <a href="tel:+82289817412">
+                                        02-898-1741~2                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 광명시 양지로 21, 1504호·1505호(일직동,유플래닛티타워동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    81                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    엘케이개발(주)                                </td>
+                                                                <td>
+                                    <a href="tel:0312149441">
+                                        031-214-9441                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 용인시 기흥구 흥덕2로87번길18,에이동 304호(영덕동,이씨티)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    82                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    주식회사 더세움                                </td>
+                                                                <td>
+                                    <a href="tel:0318133864">
+                                        031-813-3864                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 고양시 일산서구 송포로 248-6,B동 2호(가좌동)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    83                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    주식회사 두영이앤씨                                </td>
+                                                                <td>
+                                    <a href="tel:0315482196">
+                                        031-548-2196                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 용인시 기흥구 구성로 357, D동 2층 205호(청덕동, 용인테크노밸리)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    84                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    주식회사 삼인유엔아이                                </td>
+                                                                <td>
+                                    <a href="tel:+8228982441">
+                                        02-898-2441                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 광명시 새빛공원로67,B동 6층 617호(일직동,광명역자이타워)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    85                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    주식회사 스타건설                                </td>
+                                                                <td>
+                                    <a href="tel:0323280044">
+                                        032-328-0044                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 부천시 길주로 77번길 55-19, 701호 (상동, 굿모닝프라자)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    86                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    주식회사 에이플러스건설                                </td>
+                                                                <td>
+                                    <a href="tel:0319667404">
+                                        031-966-7404                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 고양시 덕양구 화중로130번길 48, 205호 (화정동, 삼원프라자)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    87                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    주식회사 에이피티건설                                </td>
+                                                                <td>
+                                    <a href="tel:+82220831530">
+                                        02-2083-1530                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 광명시 하안로 60, B동 201-1호(소하동,SK테크노 파크)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    88                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    주식회사 예은건설                                </td>
+                                                                <td>
+                                    <a href="tel:0318401126">
+                                        031-840-1126                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 안양시 동안구 벌말로 123, A동 13층 1309호(관양동, 평촌스마트베이)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    89                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    주식회사 혜인                                </td>
+                                                                <td>
+                                    <a href="tel:0317732202">
+                                        031-773-2202                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 양평군 양평읍 한빛길 24, 102호                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    90                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    초담건설㈜                                </td>
+                                                                <td>
+                                    <a href="tel:031802738502">
+                                        031-8027-3850~2                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 하남시 미사대로550, 현대지식산업센터 한강미사A동 5층 007호                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    91                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    피티코리아㈜                                </td>
+                                                                <td>
+                                    <a href="tel:0327107809">
+                                        032-710-7809                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 부천시 상일로 120, 제6층 제613호(상동, 송내리더스텔)                                </td>
+                            </tr>
+                                                        <tr>
+                                <td>
+                                    92                                </td>
+                                <td>
+                                    경기도                                </td>
+                                <td>
+                                    한별이엔씨 주식회사                                </td>
+                                                                <td>
+                                    <a href="tel:03151758022">
+                                        031-5175-8022                                    </a>
+                                </td>
+                                <td class="left">
+                                    경기도 하남시 미사대로 540,제2층 제비씨02-040호  (덕풍동, 현대지식산업센터 한강미사2차(26BL))                                </td>
+                            </tr>
+                                                    </tbody>
+                    </table>
+                </div>
+            </div>
+        </article>
+    </section>
+</main>
+<footer id="footer">
+    <nav id="footer_wrap">
+        <div id="footer_left">
+            <div class="logo"><a href="../main/index.html" title="홈 이동"><img src="../../images/common/logo_color.webp" alt="펜테크"></a></div>
+        </div>
+        <div id="footer_center">
+            <div class="address_wrap">
+                <address class="full">
+                    <div>
+                        <strong>
+                            본사 & 기업부설연구소
+                        </strong>
+                        <span>
+                            인천광역시 서해구 보도진로73번길 10
+                        </span>
+                    </div>
+                    <div>
+                        <strong>
+                            제2공장
+                        </strong>
+                        <span>
+                            인천광역시 서해구 백범로810번길 27-1
+                        </span>
+                    </div>
+                    <div>
+                        <strong>
+                            고객문의
+                        </strong>
+                        <span>
+                            1599-7041
+                        </span>
+                    </div>
+                </address>
+            </div>
+            <div class="bottom_wrap">
+                <!-- <ul>
+                    <li>
+                        <a href="">
+                            개인정보처리방침
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            이용약관
+                        </a>
+                    </li>
+                </ul> -->
+                <div class="copyright">
+                    Copyright 펜테크. All rights reserved.
+                </div>
+            </div>
+        </div>
+        <div id="footer_right">
+            <ul class="sns">
+                <li>
+                    <a href="https://blog.naver.com/p5727804" target="_blank">
+                        <img src="../../images/common/blog.svg" alt="naver blog">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/@roofmanTV" target="_blank">
+                        <img src="../../images/common/youtube.svg" alt="youtube">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</footer>
+
+
+<script type="text/javascript" src="../js/jquery.min.js"></script>
+<script type="text/javascript" src="../js/swiper-bundle.min.js"></script>
+<script type="text/javascript" src="../js/jquery-ui.min.js"></script>
+<script type="text/javascript" src="../js/scrolloverflow.js"></script>
+<script type="text/javascript" src="../js/jquery.fullPage.js"></script>
+<script type="text/javascript" src="../js/gsap.min.js"></script>
+<script type="text/javascript" src="../js/ScrollTrigger.js"></script>
+<script type="text/javascript" src="../js/ScrollToPlugin.min.js"></script>
+<script type="text/javascript" src="../js/splide.min.js"></script>
+<script type="text/javascript" src="../js/splide-extension-auto-scroll.js"></script>
+<script type="text/javascript" src="../js/aos.min.js"></script>
+<script type="text/javascript" src="../js/lenis.min.js"></script>
+
+<script type="text/javascript" src="../js/ssh-function.js"></script>
+<script type="text/javascript" src="../js/index.js"></script>
+
+</body>
+
+</html>

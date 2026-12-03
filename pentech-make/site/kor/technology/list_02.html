@@ -1,0 +1,1779 @@
+
+    <!DOCTYPE html>
+    <html lang="ko">
+
+    <head>
+        <title>펜테크</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="(주)펜테크 웹사이트">
+        <meta name="keywords" content="펜테크">
+        <meta name="author" content="CreativeAd CHANG">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="">
+        <link rel="icon" href="../../images/common/favicon_site.ico" type="image/x-icon">
+
+        <!-- Naver -->
+        <meta property="naver:title" content="펜테크">
+        <meta property="naver:description" content="(주)펜테크 웹사이트">
+        <meta property="naver:image" content="../../images/common/og_img_site.png">
+
+        <!-- Open Graph -->
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="ko_KR">
+        <meta property="og:url" content="">
+        <meta property="og:title" content="펜테크">
+        <meta property="og:description" content="(주)펜테크 웹사이트">
+        <meta property="og:image" content="../../images/common/og_img_site.png">
+
+        <!-- Twitter Card -->
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:title" content="펜테크">
+        <meta name="twitter:description" content="(주)펜테크 웹사이트">
+        <meta name="twitter:url" content="">
+        <meta name="twitter:image" content="../../images/common/og_img_site.png">
+
+        <!-- hreflang -->
+                    <link rel="alternate" href="../main/index.html" hreflang="ko" />
+                    <link rel="alternate" href="https://pentech.kr/eng/" hreflang="en" />
+                <link rel="alternate" href="https://pentech.kr/eng/" hreflang="x-default" />
+
+        <!-- JSON-LD -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Restaurant",
+                "name": "펜테크",
+                "description": "(주)펜테크 웹사이트",
+                "url": "",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressCountry": "KR",
+                    "addressLocality": "서울"
+                },
+                "openingHours": "Mo-Su 09:00-18:00"
+            }
+        </script>
+    <link rel="stylesheet" href="../css/style.css">
+<noscript><style>
+    header,
+    footer,
+    main {
+        display: none;
+    }
+</style>
+<div>
+    <style>
+        @keyframes fadeInBox {
+            0% {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes fadeInBg {
+            0% {
+                background-color: rgba(255, 255, 255, 0);
+            }
+
+            100% {
+                background-color: #fff;
+            }
+        }
+
+        .no-js-box {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            background-color: #fff;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 3%;
+            animation: fadeInBg 0.7s;
+
+            .no-js-message {
+                max-width: 600px;
+                margin: 80px auto;
+                padding: 50px 40px;
+                background: #fff;
+                border: 1px solid #e0e0e0;
+                border-radius: 12px;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+                text-align: center;
+                font-family: 'Pretendard', 'Malgun Gothic', Arial, sans-serif;
+                animation: fadeInBox 0.7s;
+
+                h2 {
+                    font-size: 1.3rem;
+                    color: #222;
+                    margin-bottom: 16px;
+                }
+
+                strong {
+                    color: #111;
+                }
+
+                p {
+                    font-size: 1rem;
+                    color: #666;
+                }
+
+                ul {
+                    margin-top: 24px;
+                    padding-left: 0;
+                    list-style: none;
+
+                    li {
+                        margin-bottom: 15px;
+                        font-size: 0.97rem;
+
+                        a {
+                            color: #1976d2;
+                            text-decoration: unset;
+                            position: relative;
+
+                            &::before {
+                                content: "";
+                                position: absolute;
+                                width: 0%;
+                                height: 1px;
+                                background-color: #1976d2;
+                                left: 0;
+                                bottom: -3px;
+                                transition: .3s;
+                            }
+
+                            &:hover::before {
+                                width: 100%;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </style>
+    <div class="no-js-box">
+        <div class="no-js-message">
+            <h2>현재 <strong>펜테크</strong> 사이트는 자바스크립트가 필요합니다.</h2>
+            <p>브라우저 설정에서 자바스크립트를 활성화 해주세요.</p>
+            <ul>
+                <li><a href="https://support.google.com/adsense/answer/12654?hl=ko" target="_blank" rel="noopener">Chrome에서 자바스크립트 활성화 방법</a></li>
+                <li><a href="https://support.microsoft.com/ko-kr/microsoft-edge/%EC%9B%B9-%EC%82%AC%EC%9D%B4%ED%8A%B8%EC%97%90%EC%84%9C-javascript-%ED%99%9C%EC%84%B1%ED%99%94-%ED%95%98%EA%B8%B0-0e3c2d4a-2c5e-4f7c-8f3e-5a9b7b6b2c69" target="_blank" rel="noopener">Edge에서 자바스크립트 활성화 방법</a></li>
+                <li><a href="https://support.apple.com/ko-kr/guide/safari/sfri11471/mac" target="_blank" rel="noopener">Safari에서 자바스크립트 활성화 방법</a></li>
+                <li><a href="https://support.mozilla.org/ko/kb/javascript-settings-for-interactive-web-pages" target="_blank" rel="noopener">Firefox에서 자바스크립트 활성화 방법</a></li>
+            </ul>
+        </div>
+    </div>
+</div></noscript>
+
+</head>
+<body>
+    <div id="cursor"><span></span></div>
+    <header id="header" class="active">
+        <nav id="header_wrap">
+            <div id="header_left">
+                <h1 class="logo">
+                    <a href="../main/index.html" title="홈 이동">
+                        <img src="../../images/common/logo_color.webp" alt="펜테크">
+                    </a>
+                </h1>
+            </div>
+            <ul id="gnb">
+                <li>
+    <a href="list_01.html">
+        기술공법
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="list_01.html">
+                    루프가드 (지붕방수)
+                </a>
+            </li>
+            <li>
+                <a href="list_02.html">
+                    월터가드 (외벽보수방수)
+                </a>
+            </li>
+            <li>
+                <a href="list_03.html">
+                    펜터가드 (지하주차장 포장)
+                </a>
+            </li>
+            <li>
+                <a href="list_04.html">
+                    로드가드 (미끄럼방지 포장)
+                </a>
+            </li>
+            <li>
+                <a href="list_05.html">
+                    폴리우레아 (친환경 방수재)
+                </a>
+            </li>
+            <li>
+                <a href="cert.html">
+                    특허 및 인증
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../example/list_gallery__bid_4.html">
+        시공사례
+    </a>
+    <div class="sub_menu">
+        <ul>
+                            <li>
+                    <a href="../example/list_gallery__bid_4.html">지붕방수(루프가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_5.html">외벽보수/방수(월터가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_6.html">바닥재</a>
+                </li>
+                        <!-- <li>
+                <a href="../example/list_gallery.html">
+                    지붕방수(루프가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_2.html">
+                    외벽보수/방수(월터가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_3.html">
+                    바닥재
+                </a>
+            </li> -->
+        </ul>
+    </div>
+</li>
+<!-- <li>
+    <a href="">
+        AI 진단
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="">
+                    에어레카
+                </a>
+            </li>
+        </ul>
+    </div>
+</li> -->
+<li>
+    <a href="../contact/download.html">
+        시공문의
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../contact/download.html">
+                    다운로드
+                </a>
+            </li>
+            <!-- <li>
+                <a href="../contact/proposal.html">
+                    제안서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/specifications.html">
+                    시방서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/catalog.html">
+                    카달로그
+                </a>
+            </li> -->
+            <li>
+                <a href="../contact/faq.html">
+                    자주묻는질문
+                </a>
+            </li>
+            <li>
+                <a href="../contact/inquiry.html">
+                    견적문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../about/ceo.html">
+        회사소개
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../about/ceo.html">
+                    CEO 인사말
+                </a>
+            </li>
+            <li>
+                <a href="../about/company.html">
+                    회사소개
+                </a>
+            </li>
+            <li>
+                <a href="../about/history.html">
+                    연혁
+                </a>
+            </li>
+            <li>
+                <a href="../about/vision.html">
+                    회사비전
+                </a>
+            </li>
+            <li>
+                <a href="../about/esg.html">
+                    ESG 경영
+                </a>
+            </li>
+            <li>
+                <a href="../about/vr.html">
+                    회사VR
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../partner/list.html">
+        협력기업
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../partner/list.html">
+                    협약사 리스트
+                </a>
+            </li>
+            <li>
+                <a href="../partner/inquiry.html">
+                    협약 문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../news/news.html">
+        소식
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../news/news.html">
+                    소식
+                </a>
+            </li>
+            <li>
+                <a href="../news/list_gallery.html">
+                    언론보도
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>            </ul>
+            <div id="header_right">
+                <div class="shop_button">
+                    <a href="">펜테크 스토어</a>
+                </div>
+                <div class="langauge_wrap">
+                    <ul>
+                        <li class="now">
+                            <a href="../main/index.html">
+                                KR
+                            </a>
+                        </li>
+                        <li class="">
+                            <a href="https://pentech.kr/eng/">
+                                EN
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <button id="menuicon" title="메뉴 열기">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="header_bg"></div>
+        <aside id="drawer">
+    <div class="drawer_wrap">
+        <ul class="gnb">
+            <li>
+    <a href="list_01.html">
+        기술공법
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="list_01.html">
+                    루프가드 (지붕방수)
+                </a>
+            </li>
+            <li>
+                <a href="list_02.html">
+                    월터가드 (외벽보수방수)
+                </a>
+            </li>
+            <li>
+                <a href="list_03.html">
+                    펜터가드 (지하주차장 포장)
+                </a>
+            </li>
+            <li>
+                <a href="list_04.html">
+                    로드가드 (미끄럼방지 포장)
+                </a>
+            </li>
+            <li>
+                <a href="list_05.html">
+                    폴리우레아 (친환경 방수재)
+                </a>
+            </li>
+            <li>
+                <a href="cert.html">
+                    특허 및 인증
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../example/list_gallery__bid_4.html">
+        시공사례
+    </a>
+    <div class="sub_menu">
+        <ul>
+                            <li>
+                    <a href="../example/list_gallery__bid_4.html">지붕방수(루프가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_5.html">외벽보수/방수(월터가드)</a>
+                </li>
+                            <li>
+                    <a href="../example/list_gallery__bid_6.html">바닥재</a>
+                </li>
+                        <!-- <li>
+                <a href="../example/list_gallery.html">
+                    지붕방수(루프가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_2.html">
+                    외벽보수/방수(월터가드)
+                </a>
+            </li>
+            <li>
+                <a href="../example/list_gallery_3.html">
+                    바닥재
+                </a>
+            </li> -->
+        </ul>
+    </div>
+</li>
+<!-- <li>
+    <a href="">
+        AI 진단
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="">
+                    에어레카
+                </a>
+            </li>
+        </ul>
+    </div>
+</li> -->
+<li>
+    <a href="../contact/download.html">
+        시공문의
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../contact/download.html">
+                    다운로드
+                </a>
+            </li>
+            <!-- <li>
+                <a href="../contact/proposal.html">
+                    제안서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/specifications.html">
+                    시방서
+                </a>
+            </li>
+            <li>
+                <a href="../contact/catalog.html">
+                    카달로그
+                </a>
+            </li> -->
+            <li>
+                <a href="../contact/faq.html">
+                    자주묻는질문
+                </a>
+            </li>
+            <li>
+                <a href="../contact/inquiry.html">
+                    견적문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../about/ceo.html">
+        회사소개
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../about/ceo.html">
+                    CEO 인사말
+                </a>
+            </li>
+            <li>
+                <a href="../about/company.html">
+                    회사소개
+                </a>
+            </li>
+            <li>
+                <a href="../about/history.html">
+                    연혁
+                </a>
+            </li>
+            <li>
+                <a href="../about/vision.html">
+                    회사비전
+                </a>
+            </li>
+            <li>
+                <a href="../about/esg.html">
+                    ESG 경영
+                </a>
+            </li>
+            <li>
+                <a href="../about/vr.html">
+                    회사VR
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../partner/list.html">
+        협력기업
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../partner/list.html">
+                    협약사 리스트
+                </a>
+            </li>
+            <li>
+                <a href="../partner/inquiry.html">
+                    협약 문의
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>
+<li>
+    <a href="../news/news.html">
+        소식
+    </a>
+    <div class="sub_menu">
+        <ul>
+            <li>
+                <a href="../news/news.html">
+                    소식
+                </a>
+            </li>
+            <li>
+                <a href="../news/list_gallery.html">
+                    언론보도
+                </a>
+            </li>
+        </ul>
+    </div>
+</li>        </ul>
+        <div class="button_wrap">
+            <a href="">펜테크 스토어</a>
+        </div>
+    </div>
+</aside>    </header>
+<main id="sub_page" class="technology list_page">
+    <section class="s01">
+        <div class="bg"><img src="../../images/technology/list_02/s01_bg.webp" alt=""></div>
+        <article>
+            <div class="wrap">
+                <div class="title_wrap">
+                    <h2>
+                        기술공법
+                    </h2>
+                </div>
+            </div>
+            <div class="path_wrap">
+                <div class="home">
+    <a href="../main/index.html">
+        <img src="../../images/common/home_icon.webp" alt="">
+    </a>
+</div>
+<div class="menu_wrap">
+    <div class="menu">
+        <div class="current">
+            <span>
+                기술공법            </span>
+            <div class="arrow">
+                <svg width="9" height="5" viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.5 0.5L4.5 4.5L8.5 0.5" stroke="white" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </div>
+        </div>
+        <div class="sub_menu">
+            <ul>
+                <li>
+                    <a href="list.html">
+                        기술공법
+                    </a>
+                </li>
+                <li>
+                    <a href="../example/list_gallery.html">
+                        시공사례
+                    </a>
+                </li>
+                <!-- <li>
+                    <a href="#;">
+                        AI 진단
+                    </a>
+                </li> -->
+                <li>
+                    <a href="../contact/proposal.html">
+                        시공문의
+                    </a>
+                </li>
+                <li>
+                    <a href="../about/ceo.html">
+                        회사소개
+                    </a>
+                </li>
+                <li>
+                    <a href="../partner/list.html">
+                        협력기업
+                    </a>
+                </li>
+                <li>
+                    <a href="../news/news.html">
+                        소식
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="menu">
+        <div class="current">
+            <span>
+                월터가드 (외벽보수방수)            </span>
+            <div class="arrow">
+                <svg width="9" height="5" viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.5 0.5L4.5 4.5L8.5 0.5" stroke="white" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </div>
+        </div>
+        <div class="sub_menu">
+            <ul>
+                                    <li>
+                        <a href="list_01.html">
+                            루프가드 (지붕방수)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="list_02.html">
+                            월터가드 (외벽보수방수)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="list_03.html">
+                            펜터가드 (지하주차장 포장)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="list_04.html">
+                            로드가드 (미끄럼방지 포장)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="list_05.html">
+                            폴리우레아 (친환경 방수재)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="cert.html">
+                            특허 및 인증
+                        </a>
+                    </li>
+                            </ul>
+        </div>
+    </div>
+</div>            </div>
+        </article>
+    </section>
+    <section class="s02">
+        <article>
+            <div class="wrap">
+                <div class="title ver2" data-aos="fade">
+                    <h2>
+                        <div class="icon_wrap ver2">
+                            <img src="../../images/technology/technology_logo2.svg" alt=""/>
+                        </div>
+                        월터가드 (외벽보수방수)
+                    </h2>
+                </div>
+                <div class="content" data-aos="fade">
+                    <div class="sub_title">
+                        <p>
+                            외벽 하자는 미관 문제가 아닌, <strong>구조 안전의 신호</strong>입니다
+                        </p>
+                        <span>
+                            외벽 하자는 단순한 도장 손상이 아니라 누수와 구조 내구성 저하로 직결되는 문제입니다.<br>
+                            <br>
+                            외벽 재도장 주기가 5년에서 8년으로 늘어나면 외벽 하자를 보수할 기회가 그만큼 줄어들게 되어 <br class="pc_only">
+                            균열보수 및 재도장 공법을 잘 선택해야 한다는 뜻입니다.
+                        </span>
+                    </div>
+                </div>
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            외벽 균열 원인
+                        </p>
+                    </div>
+                    <div class="table_wrap">
+                        <div class="table" >
+                            <table>
+                                <colgroup>
+                                    <col width="50px">
+                                </colgroup>
+                                <tbody>
+                                    <tr>
+                                        <th>
+                                            <div class="check">
+                                                <img src="../../images/technology/check.webp" alt="">
+                                            </div>
+                                        </th>
+                                        <th>
+                                            건조
+                                        </th>
+                                        <td>
+                                            콘크리트 건조 수축
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th>
+                                            <div class="check">
+                                                <img src="../../images/technology/check.webp" alt="">
+                                            </div>
+                                        </th>
+                                        <th>
+                                            온도변화
+                                        </th>
+                                        <td>
+                                            온도 변화에 따른 팽창·수축
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th>
+                                            <div class="check">
+                                                <img src="../../images/technology/check.webp" alt="">
+                                            </div>
+                                        </th>
+                                        <th>
+                                            변형
+                                        </th>
+                                        <td>
+                                            구조체 미세 변형
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th>
+                                            <div class="check">
+                                                <img src="../../images/technology/check.webp" alt="">
+                                            </div>
+                                        </th>
+                                        <th>
+                                            접합부
+                                        </th>
+                                        <td>
+                                            창호·슬라브 접합부 응력 집중
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="img">
+                            <img src="../../images/technology/list_02/01.webp" alt=""/>
+                        </div>
+                    </div>
+                    <div class="duble_img ver2">
+                        <figure>
+                            <img src="../../images/technology/list_02/02.webp" alt=""/>
+                            <p>층간조인트 균열</p>
+                        </figure>
+                        <figure>
+                            <img src="../../images/technology/list_02/03.webp" alt=""/>
+                            <p>ALC블럭</p>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            반복적으로 발생하는 외벽 하자 사례
+                        </p>
+                    </div>
+                    
+                    <div class="table_wrap ver3">
+                        <div>
+                            <div class="table" >
+                                <table>
+                                    <colgroup>
+                                        <col width="50px">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <th>
+                                                <div class="check">
+                                                    <img src="../../images/technology/check.webp" alt="">
+                                                </div>
+                                            </th>
+                                            <th>
+                                                단차 발생
+                                            </th>
+                                            <td>
+                                                외벽 마감층 박리
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <div class="check">
+                                                    <img src="../../images/technology/check.webp" alt="">
+                                                </div>
+                                            </th>
+                                            <th>
+                                                백화(Efflorescence)
+                                            </th>
+                                            <td>
+                                                수분 이동(누수)의 명확한 증거
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <div class="check">
+                                                    <img src="../../images/technology/check.webp" alt="">
+                                                </div>
+                                            </th>
+                                            <th>
+                                                침수 흔적
+                                            </th>
+                                            <td>
+                                                외벽 → 실내 누수로 연결
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <div class="check">
+                                                    <img src="../../images/technology/check.webp" alt="">
+                                                </div>
+                                            </th>
+                                            <th>
+                                                미세 균열
+                                            </th>
+                                            <td>
+                                                육안으로 보이지 않지만 누수의 시작점
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="sub_title mb">
+                                <p>
+                                    외벽 누수와 구조적 문제의 상관관계
+                                </p>
+                                <dl>
+                                    <dd>
+                                        외벽 균열 → 빗물 침투
+                                    </dd>
+                                    <dd>
+                                        단열재 습윤 → 결로·곰팡이
+                                    </dd>
+                                    <dd>
+                                        철근 부식 → 구조 내구성 저하
+                                    </dd>
+                                </dl>
+                            </div>
+                        </div>
+
+                        <div class="img">
+                            <img src="../../images/technology/list_02/04.webp" alt=""/>
+                            <p>외벽_창문 코킹 균열</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="content" data-aos="fade">
+                    <div class="sub_title">
+                        <div>
+                            <p class="mb">
+                                <strong>월터가드 핵심 기술 요소</strong> (Key Technology)
+                            </p>
+                            <div class="flex">
+                                <div>
+                                    <dl>
+                                        <dt>
+                                            고탄성 방수 페인트의 성능
+                                        </dt>
+                                        <dd>
+                                            일반 수성·실리콘 발수 페인트와 차별화된 고탄성 구조
+                                        </dd>
+                                        <dd>
+                                            미세 균열 위에서도 연속적인 방수막 형성
+                                        </dd>
+                                        <dd>
+                                            자외선(UV), 비, 오염에 강한 외벽 전용 설계
+                                        </dd>
+                                    </dl>
+                                    <dl>
+                                        <dt>
+                                            층간 조인트·베란다 난간 균열 해결 방식
+                                        </dt>
+                                        <dd>
+                                            PC 구조, 드라이비트 외벽의 고질적 균열 대응
+                                        </dd>
+                                        <dd>
+                                            베란다 난간 하단 미세 틈에서 시작되는 누수 차단
+                                        </dd>
+                                        <dd>
+                                            단순 퍼티로 해결 불가능한 이음부 균열 문제 해결
+                                        </dd>
+                                        <dd>
+                                            지붕 방수에서 검증된 복합시트공법 적용
+                                        </dd>
+                                        <dd>
+                                            루프가드 공법의 확장성과 효과성 입증
+                                        </dd>
+                                    </dl>
+                                    <dl>
+                                        <dt>
+                                            고내후성미세균열 차단 코팅
+                                        </dt>
+                                        <dd>
+                                            보이지 않는 미세균열 위에 100% 수성 아크릴 수지 코팅
+                                        </dd>
+                                        <dd>
+                                            자체가교(Self-crosslinking) 구조 형성
+                                        </dd>
+                                        <dd>
+                                            인장강도·표면강도 향상
+                                        </dd>
+                                        <dd>
+                                            내구성·내오염성·내알카리성·내후성 우수
+                                        </dd>
+                                        <dd>
+                                            재도장 주기 대폭 연장 (기존 5년 → 8~10년)
+                                        </dd>
+                                    </dl>
+                                    <dl>
+                                        <dt>
+                                            AI 균열진단 시스템과의 결합
+                                        </dt>
+                                        <dd>
+                                            드론 촬영 + AI 균열 분석
+                                        </dd>
+                                        <dd>
+                                            균열 위치·길이·심각도 자동 분석
+                                        </dd>
+                                        <dd>
+                                            보수 범위 과잉·누락 방지
+                                        </dd>
+                                        <dd>
+                                            시공 전·후 비교 감리 리포트 제공
+                                        </dd>
+                                    </dl>
+                                </div>
+
+                                <div class="img_btn">
+                                    <div class="haha">
+                                        <div class="img_btn_wrap">
+                                            <img src="../../images/technology/list_02/05.webp" alt=""/>
+                                        </div>
+                                    </div>
+                                    <div class="haha">
+                                        <div class="img_btn_wrap">
+                                            <img src="../../images/technology/list_02/06.webp" alt=""/>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- 시공현장 01-->
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            <strong>Wallter Guard 공법 개요<br> 건축물 상태에 따라 퍼티, 중도 및 시트 부착 공정 조절 가능</strong> 
+                        </p>
+                        <span>- 1차 공정: 백업제 충전 및 외부용 퍼티<br>
+                            - 2차 공정: 하도(월터가드)<br>
+                            - 3차 공정: Roof Guard 중도 1차<br>
+                            - 4차 공정: WALLTER Guard 시트 부착 및 함침<br>
+                            - 5차 공정: Roof Guard 중도 2차(선택)<br>
+                            - 6차 공정: WALLTER Guard 상도</span>
+                    </div>
+                    <div class="sub_title mb">
+                        <p>
+                            <strong>적용분야 : 외벽</strong> 
+                        </p>
+                        <span>ALC, 적벽돌, 노출 콘크리트, 타일, 드라이비트</span>
+                    </div>
+
+                    <div class="sub_title mb">
+                        <p>
+                            <strong>월터가드 – 함침 과정</strong>  
+                        </p>
+                    </div>
+                    <div class="step arrow_icon">
+                        <ul>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_01.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>1차공정</p>
+                                        <span>
+                                            하도
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_02.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>2차공정</p>
+                                        <span>
+                                            중도1차
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_03.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>3차공정</p>
+                                        <span>
+                                            시트부착
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_04.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>4차공정</p>
+                                        <span>
+                                            함침 / 중도 2차
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            <strong>월터가드 – 외벽, 층간 조인트 함침</strong>  
+                        </p>
+                    </div>
+                    <div class="step">
+                        <ul>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_06.webp" alt=""></div>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_07.webp" alt=""></div>
+                                </figure>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <!-- 시공현장 02-->
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            <strong>월터가드 – 아파트 외벽 시공 공정</strong>  
+                        </p>
+                    </div>
+                    <div class="step arrow_icon">
+                        <ul>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_08.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>1차 공정</p>
+                                        <span>
+                                            백업제 충전 및 외부용 퍼티
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_09.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>2차 공정</p>
+                                        <span>
+                                            하도(월터가드)
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_10.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>3차 공정</p>
+                                        <span>
+                                            중도 1차 도포
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_11.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>4차 공정</p>
+                                        <span>
+                                            시트 부착 및 함침
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_12.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>5차 공정</p>
+                                        <span>
+                                            중도 2차 도포
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_13.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>6차 공정</p>
+                                        <span>
+                                            상도
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            <strong>월터가드 – 아파트 외벽 시공 완료</strong> 
+                        </p>
+                    </div>
+                    <div class="step">
+                        <ul>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_14.webp" alt=""></div>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_15.webp" alt=""></div>
+                                </figure>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+
+
+                <!-- 시공현장 03 -->
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            <strong>월터가드 – 교회 외벽 시공 공정</strong> 
+                        </p>
+                    </div>
+                    <div class="step arrow_icon">
+                        <ul>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_16.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>1차 공정</p>
+                                        <span>
+                                            백업제 충전 및 외부용 퍼티
+    
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_17.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>2차 공정</p>
+                                        <span>
+                                            하도(월터가드)
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_18.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>3~4차 공정</p>
+                                        <span>
+                                        중도 도포 → 시트 부착 및 함침
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_19.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>5차 공정</p>
+                                        <span>
+                                            상도
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            <strong>월터가드 – 교회 외벽 시공 완료</strong> 
+                        </p>
+                    </div>
+                    <div class="step">
+                        <ul>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_20.webp" alt=""></div>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_21.webp" alt=""></div>
+                                </figure>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 시공현장 04 -->
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            <strong>월터가드 – ALC 외벽 시공 공정</strong> 
+                        </p>
+                    </div>
+                    <div class="step arrow_icon">
+                        <ul>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_22.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>1차 공정</p>
+                                        <span>
+                                            하도, 시트부착/함침
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_23.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>2차 공정</p>
+                                        <span>
+                                           중도 1-2차
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_24.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>2차 공정</p>
+                                        <span>
+                                         하도(월터가드)
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_25.webp" alt=""></div>
+                                    <figcaption>
+                                        <p>3차 공정</p>
+                                        <span>
+                                          상도
+                                        </span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            <strong>월터가드 – ALC 외벽 시공 완료</strong>
+                        </p>
+                    </div>
+                    <div class="step">
+                        <ul>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_26.webp" alt=""></div>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/step_27.webp" alt=""></div>
+                                </figure>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            적용 사례
+                        </p>
+                    </div>
+                    <div class="example">
+                        <div class="splide">
+                            <div class="splide__track">
+                                <div class="splide__list">
+                                    <div class="splide__slide">
+                                        <figure>
+                                            <div class="img_wrap"><img src="../../images/technology/list_02/example_01.webp" alt=""></div>
+                                            <figcaption>
+                                                <p>
+                                                    DMC한양아파트
+                                                </p>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                    <div class="splide__slide">
+                                        <figure>
+                                            <div class="img_wrap"><img src="../../images/technology/list_02/example_02.webp" alt=""></div>
+                                            <figcaption>
+                                                <p>
+                                                    경주 삼익아파트
+                                                </p>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                    <div class="splide__slide">
+                                        <figure>
+                                            <div class="img_wrap"><img src="../../images/technology/list_02/example_03.webp" alt=""></div>
+                                            <figcaption>
+                                                <p>
+                                                    포항 삼도아파트
+                                                </p>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                    <div class="splide__slide">
+                                        <figure>
+                                            <div class="img_wrap"><img src="../../images/technology/list_02/example_04.webp" alt=""></div>
+                                            <figcaption>
+                                                <p>
+                                                    주안 한신아파트
+                                                </p>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                    <div class="splide__slide">
+                                        <figure>
+                                            <div class="img_wrap"><img src="../../images/technology/list_02/example_05.webp" alt=""></div>
+                                            <figcaption>
+                                                <p>
+                                                    서초 래미안아파트
+                                                </p>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                    <!-- <div class="splide__slide">
+                                        <figure>
+                                            <div class="img_wrap"><img src="../../images/technology/list_02/example_06.webp" alt=""></div>
+                                            <figcaption>
+                                                <p>
+                                                    용인 김량장동 금호어울림아파트
+                                                </p>
+                                            </figcaption>
+                                        </figure>
+                                    </div> -->
+                                    
+                                    <div class="splide__slide">
+                                        <figure>
+                                            <div class="img_wrap"><img src="../../images/technology/list_02/example_07.webp" alt=""></div>
+                                            <figcaption>
+                                                <p>
+                                                    인천 십정 백영아파트
+                                                </p>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                    
+                                    <div class="splide__slide">
+                                        <figure>
+                                            <div class="img_wrap"><img src="../../images/technology/list_02/example_08.webp" alt=""></div>
+                                            <figcaption>
+                                                <p>
+                                                    경동 경동아파트
+                                                </p>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            시험성적서
+                        </p>
+                    </div>
+                    <div class="table" >
+                        <table>
+                            <thead>
+                                <!-- <tr>
+                                    <th colspan="4" class="center">
+                                        월터가드중도
+                                    </th>
+                                </tr> -->
+                                <tr>
+                                    <th class="center">
+                                        항목
+                                    </th>
+                                    <th class="center">
+                                        기준
+                                    </th>
+                                    <th class="center">
+                                        결과
+                                    </th>
+                                    <th class="center">
+                                        판정
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>은폐율</td>
+                                    <td class="center">96 이상</td>
+                                    <td class="center">98</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                                <tr>
+                                    <td>적신도막의 은폐율</td>
+                                    <td class="center">94 이상</td>
+                                    <td class="center">97.5</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                                <tr>
+                                    <td>고화건조 (분)</td>
+                                    <td class="center">60 이하</td>
+                                    <td class="center">35</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                                <tr>
+                                    <td>45' 0' 확산반사율</td>
+                                    <td class="center">87 이상</td>
+                                    <td class="center">93</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                                <tr>
+                                    <td>내세척성 (회)</td>
+                                    <td class="center">1000 이상</td>
+                                    <td class="center">이상없음</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                                <tr>
+                                    <td>촉진 내후성</td>
+                                    <td class="center">500시간 이상없을 것</td>
+                                    <td class="center">이상없음</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                                <tr>
+                                    <td>내알칼리성</td>
+                                    <td class="center">이상없을것</td>
+                                    <td class="center">이상없음</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                                <tr>
+                                    <td>내오염성</td>
+                                    <td class="center">이상없을것</td>
+                                    <td class="center">이상없음</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                                <tr>
+                                    <td>발수성</td>
+                                    <td class="center">R8</td>
+                                    <td class="center">R8</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                                <tr>
+                                    <td>광택 (60°)</td>
+                                    <td class="center">30 이상</td>
+                                    <td class="center">34</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                                <tr>
+                                    <td>광택 (85°)</td>
+                                    <td class="center">70 이상</td>
+                                    <td class="center">75</td>
+                                    <td class="center">합격</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="cert">
+                        <ul>
+                            <li>
+                                <figure>
+                                    <figcaption>
+                                        <p>
+                                            제 10-1857764호<br> 건축물 외벽 시트보수공법 및 고정장치
+                                        </p>
+                                    </figcaption>
+
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/cert_01.webp" alt=""></div>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <figcaption>
+                                        <p>
+                                            제 10-2470660호<br> 건물 외벽 보수 보강 및 방수공법
+                                        </p>
+                                    </figcaption>
+
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/cert_02.webp" alt=""></div>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure>
+                                    <figcaption>
+                                        <p>
+                                            제 10-2596351호<br> 융복합형 차열방수페인트
+                                        </p>
+                                    </figcaption>
+
+                                    <div class="img_wrap"><img src="../../images/technology/list_02/cert_03.webp" alt=""></div>
+                                </figure>
+                            </li>
+                        </ul>
+
+                        <div class="btn_wrap">
+                            <a href="cert.html" target="_blank">특허 및 인증 페이지 바로가기</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="content" data-aos="fade">
+                    <div class="sub_title mb">
+                        <p>
+                            지금 바로 외벽 상태를 진단받아보세요.
+                        </p>
+                    </div>
+                    <div class="button_wrap">
+                        <div class="b_more">
+                            <a href="../contact/inquiry.html" target="_blank">
+                                견적 및 시공 문의하기
+                                <div class="plus">
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </a>
+                        </div>
+                      <!--  <div class="b_more">
+                            <a href="../contact/inquiry.html" target="_blank">
+                                시공 문의하기
+                                <div class="plus">
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </a>
+                        </div>--> 
+                        <div class="b_more">
+                            <a href="../contact/catalog.html" target="_blank">
+                                자료실 보러가기
+                                <div class="plus">
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="label">
+                        전문 상담 전화
+                        <a href="tel:+8215997041">1599-7041</a>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </section>
+</main>
+<footer id="footer">
+    <nav id="footer_wrap">
+        <div id="footer_left">
+            <div class="logo"><a href="../main/index.html" title="홈 이동"><img src="../../images/common/logo_color.webp" alt="펜테크"></a></div>
+        </div>
+        <div id="footer_center">
+            <div class="address_wrap">
+                <address class="full">
+                    <div>
+                        <strong>
+                            본사 & 기업부설연구소
+                        </strong>
+                        <span>
+                            인천광역시 서해구 보도진로73번길 10
+                        </span>
+                    </div>
+                    <div>
+                        <strong>
+                            제2공장
+                        </strong>
+                        <span>
+                            인천광역시 서해구 백범로810번길 27-1
+                        </span>
+                    </div>
+                    <div>
+                        <strong>
+                            고객문의
+                        </strong>
+                        <span>
+                            1599-7041
+                        </span>
+                    </div>
+                </address>
+            </div>
+            <div class="bottom_wrap">
+                <!-- <ul>
+                    <li>
+                        <a href="">
+                            개인정보처리방침
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            이용약관
+                        </a>
+                    </li>
+                </ul> -->
+                <div class="copyright">
+                    Copyright 펜테크. All rights reserved.
+                </div>
+            </div>
+        </div>
+        <div id="footer_right">
+            <ul class="sns">
+                <li>
+                    <a href="https://blog.naver.com/p5727804" target="_blank">
+                        <img src="../../images/common/blog.svg" alt="naver blog">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/@roofmanTV" target="_blank">
+                        <img src="../../images/common/youtube.svg" alt="youtube">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</footer>
+
+
+<script type="text/javascript" src="../js/jquery.min.js"></script>
+<script type="text/javascript" src="../js/swiper-bundle.min.js"></script>
+<script type="text/javascript" src="../js/jquery-ui.min.js"></script>
+<script type="text/javascript" src="../js/scrolloverflow.js"></script>
+<script type="text/javascript" src="../js/jquery.fullPage.js"></script>
+<script type="text/javascript" src="../js/gsap.min.js"></script>
+<script type="text/javascript" src="../js/ScrollTrigger.js"></script>
+<script type="text/javascript" src="../js/ScrollToPlugin.min.js"></script>
+<script type="text/javascript" src="../js/splide.min.js"></script>
+<script type="text/javascript" src="../js/splide-extension-auto-scroll.js"></script>
+<script type="text/javascript" src="../js/aos.min.js"></script>
+<script type="text/javascript" src="../js/lenis.min.js"></script>
+
+<script type="text/javascript" src="../js/ssh-function.js"></script>
+<script type="text/javascript" src="../js/index.js"></script>
+
+</body>
+
+</html>
