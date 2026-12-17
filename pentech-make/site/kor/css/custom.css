@@ -2,3 +2,11 @@ main#main_page section.s01 .swiper_controls { display: none !important; }
 main#main_page section.s01 .swiper-wrapper,
 main#main_page section.s01 .swiper-slide { width: 100% !important; transform: none !important; opacity: 1 !important; }
 @media (max-width: 767px) { main#main_page section.s01 figcaption p br { display: none; } }
+
+main#main_page section.s02 .hl-box {
+    background: rgba(0, 38, 87, 0.85);
+    padding: 0.1em 0.4em;
+    border-radius: 8px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
