@@ -7,13 +7,10 @@ main#main_page section.s01 .swiper_controls { display: none !important; }
 /* 사진이 뜨기 전에도 흰 글자가 보이도록 */
 main#main_page section.s01 .swiper-slide { background-color: #0a1a33; }
 
-/* 사진 위 어두운 남색 필터 (글자가 있는 왼쪽을 더 진하게) */
-main#main_page section.s01 article .wrap .swiper .swiper-wrapper .swiper-slide figure .img_wrap::before {
-    background: linear-gradient(90deg, rgba(6, 18, 42, 0.8) 0%, rgba(6, 18, 42, 0.6) 55%, rgba(6, 18, 42, 0.35) 100%);
-}
-
-main#main_page section.s01 figcaption h2,
-main#main_page section.s01 figcaption p { text-shadow: 0 2px 12px rgba(4, 12, 30, 0.7); }
+/* 슬라이드가 1장이라 스크립트가 넣는 인라인 위치·투명도가 어긋나므로 고정한다.
+   제목·설명의 등장 효과와는 무관하다 */
+main#main_page section.s01 .swiper-wrapper,
+main#main_page section.s01 .swiper-slide { width: 100% !important; transform: none !important; opacity: 1 !important; }
 
 /* 좁은 화면에서는 설명 문구의 강제 줄바꿈을 풀어 자연스럽게 흐르게 한다 */
 @media (max-width: 767px) {
