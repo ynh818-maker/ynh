@@ -4,7 +4,8 @@ main#main_page section.s01 .swiper-slide { width: 100% !important; transform: no
 @media (max-width: 767px) { main#main_page section.s01 figcaption p br { display: none; } }
 
 main#main_page section.s02 .hl-box {
-    background: rgba(0, 38, 87, 0.85);
+    background: #8ec5ff;
+    color: #000;
     padding: 0.1em 0.4em;
     border-radius: 8px;
     box-decoration-break: clone;
