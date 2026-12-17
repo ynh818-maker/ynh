@@ -50,8 +50,6 @@ main#main_page section.s03 .right_wrap .s03-next::before { transform: translateX
     main#main_page section.s03 .right_wrap .s03-prev:hover,
     main#main_page section.s03 .right_wrap .s03-next:hover { background-color: #104db3; }
 }
-main#main_page section.s03 .right_wrap .s03-prev.swiper-button-disabled,
-main#main_page section.s03 .right_wrap .s03-next.swiper-button-disabled { opacity: .35; cursor: default; pointer-events: none; }
 
 /* narrower screens: arrows slightly overlap the empty padding of the card, never its text */
 @media (max-width: calc(1320px + 6vw)) {

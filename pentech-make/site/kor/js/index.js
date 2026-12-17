@@ -251,6 +251,8 @@ window.addEventListener("DOMContentLoaded", function () {
         // content swiper
         const s03_swiper_slide = new Swiper(".s03 .right_wrap .swiper", {
             speed: 500,
+            loop: true,
+            loopAdditionalSlides: 1,
             slidesPerView: 1,
             autoHeight: true,
             centeredSlides: true,
@@ -263,16 +265,16 @@ window.addEventListener("DOMContentLoaded", function () {
                 nextEl: ".s03 .right_wrap .s03-next",
             },
             on: {
-                // 탭 활성 표시는 슬라이드 인덱스를 따라간다
+                // 탭 활성 표시는 원래 순서 기준인 realIndex 를 따라간다 (loop 에서는 activeIndex 가 달라짐)
                 slideChange(swiper) {
                     s03_tabs.forEach((slide, i) => {
-                        slide.classList.toggle("active", i === swiper.activeIndex);
+                        slide.classList.toggle("active", i === swiper.realIndex);
                     });
 
                     // 화면 높이가 낮아 활성 탭이 잘려 있으면 보이게 이동
-                    const activeTab = s03_tabs[swiper.activeIndex];
+                    const activeTab = s03_tabs[swiper.realIndex];
                     if (activeTab && !activeTab.classList.contains("swiper-slide-fully-visible")) {
-                        s03_swiper_tab.slideTo(swiper.activeIndex);
+                        s03_swiper_tab.slideTo(swiper.realIndex);
                     }
                 },
             },
@@ -282,7 +284,7 @@ window.addEventListener("DOMContentLoaded", function () {
         s03_tabs.forEach((slide, index) => {
             slide.addEventListener("click", (e) => {
                 e.preventDefault();
-                s03_swiper_slide.slideTo(index);
+                s03_swiper_slide.slideToLoop(index);
             });
         });
 
