@@ -1,18 +1,4 @@
-/* 메인 소개 화면(.s01) 전용 추가 스타일. style.css 는 수정하지 않는다. */
-
-/* index.js 가 이 요소를 찾아 이벤트를 붙이므로 마크업은 두고 화면에서만 숨긴다.
-   style.css 의 선택자가 더 구체적이라 !important 가 필요하다 */
 main#main_page section.s01 .swiper_controls { display: none !important; }
-
-/* 사진이 뜨기 전에도 흰 글자가 보이도록 */
-main#main_page section.s01 .swiper-slide { background-color: #0a1a33; }
-
-/* 슬라이드가 1장이라 스크립트가 넣는 인라인 위치·투명도가 어긋나므로 고정한다.
-   제목·설명의 등장 효과와는 무관하다 */
 main#main_page section.s01 .swiper-wrapper,
 main#main_page section.s01 .swiper-slide { width: 100% !important; transform: none !important; opacity: 1 !important; }
-
-/* 좁은 화면에서는 설명 문구의 강제 줄바꿈을 풀어 자연스럽게 흐르게 한다 */
-@media (max-width: 767px) {
-    main#main_page section.s01 figcaption p br { display: none; }
-}
+@media (max-width: 767px) { main#main_page section.s01 figcaption p br { display: none; } }
