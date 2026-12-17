@@ -77,3 +77,7 @@ main#main_page section.s03 .right_wrap .s03-next.swiper-button-disabled { opacit
     main#main_page section.s03 article .wrap { gap: 40px; }
     main#main_page section.s03 article .wrap .right_wrap { max-width: 366px; }
 }
+
+/* s03 tab list: extra space under the "more" button (change the value here) */
+main#main_page section.s03 { --s03-tab-gap: 8px; }
+main#main_page section.s03 article .wrap .left_wrap .swiper { margin-top: var(--s03-tab-gap); }
