@@ -234,147 +234,56 @@ window.addEventListener("DOMContentLoaded", function () {
 
 
         /* ===============================
-        s03 : Swiper + ScrollTrigger
+        s03 : Swiper (모든 화면 폭에서 가로 방식, 화살표/탭으로만 이동)
         =============================== */
 
-        let s03_swiper_slide = null;
-        let s03_swiper_tab = null;
-        let s03ST = null;
-        let isPC = window.innerWidth >= 768;
+        // tab swiper
+        const s03_swiper_tab = new Swiper(".s03 .left_wrap .swiper", {
+            direction: 'vertical',
+            spaceBetween: 15,
+            slidesPerView: "auto",
+            watchSlidesProgress: true,
+        });
 
-        /* ---------- Swiper ---------- */
+        // 모바일에서는 탭 목록이 숨겨져 swiper.slides 가 비므로 DOM 에서 직접 찾는다
+        const s03_tabs = document.querySelectorAll(".s03 .left_wrap .swiper-slide");
 
-        function initS03Swiper() {
+        // content swiper
+        const s03_swiper_slide = new Swiper(".s03 .right_wrap .swiper", {
+            speed: 500,
+            slidesPerView: 1,
+            autoHeight: true,
+            centeredSlides: true,
+            watchSlidesProgress: true,
+            direction: 'horizontal',
+            spaceBetween: 30,
+            allowTouchMove: false,
+            navigation: {
+                prevEl: ".s03 .right_wrap .s03-prev",
+                nextEl: ".s03 .right_wrap .s03-next",
+            },
+            on: {
+                // 탭 활성 표시는 슬라이드 인덱스를 따라간다
+                slideChange(swiper) {
+                    s03_tabs.forEach((slide, i) => {
+                        slide.classList.toggle("active", i === swiper.activeIndex);
+                    });
 
-            // tab swiper
-            s03_swiper_tab = new Swiper(".s03 .left_wrap .swiper", {
-                direction: 'vertical',
-                spaceBetween: 15,
-                slidesPerView: "auto",
-                watchSlidesProgress: true,
-            });
-
-            // content swiper
-            s03_swiper_slide = new Swiper(".s03 .right_wrap .swiper", {
-                speed: 500,
-                slidesPerView: 1,
-                autoHeight: true,
-                centeredSlides: true,
-                watchSlidesProgress: true,
-                direction: window.innerWidth >= 768 ? 'vertical' : 'horizontal',
-                spaceBetween: window.innerWidth >= 768 ? 60 : 30,
-                allowTouchMove: window.innerWidth < 768,
-            });
-        }
-
-        function killS03Swiper() {
-            if (s03_swiper_slide) {
-                s03_swiper_slide.destroy(true, true);
-                s03_swiper_slide = null;
-            }
-            if (s03_swiper_tab) {
-                s03_swiper_tab.destroy(true, true);
-                s03_swiper_tab = null;
-            }
-        }
-
-        /* ---------- ScrollTrigger ---------- */
-
-        function initS03Scroll() {
-            const section = document.querySelector(".s03");
-            if (!section || !s03_swiper_slide) return;
-
-            const slideCount = s03_swiper_slide.slides.length;
-
-            s03ST = ScrollTrigger.create({
-                trigger: section,
-                start: "top top",
-                end: () => `+=${window.innerHeight / 1.5 * slideCount}`,
-                pin: true,
-                scrub: 0.5,
-                onUpdate(self) {
-                    const index = Math.min(
-                        slideCount - 1,
-                        Math.round(self.progress * (slideCount - 1))
-                    );
-
-                    if (s03_swiper_slide.activeIndex !== index) {
-                        s03_swiper_slide.slideTo(index);
+                    // 화면 높이가 낮아 활성 탭이 잘려 있으면 보이게 이동
+                    const activeTab = s03_tabs[swiper.activeIndex];
+                    if (activeTab && !activeTab.classList.contains("swiper-slide-fully-visible")) {
+                        s03_swiper_tab.slideTo(swiper.activeIndex);
                     }
+                },
+            },
+        });
 
-                    s03_swiper_tab.slides.forEach((slide, i) => {
-                        slide.classList.toggle("active", i === index);
-                    });
-                }
+        // tab click → slide
+        s03_tabs.forEach((slide, index) => {
+            slide.addEventListener("click", (e) => {
+                e.preventDefault();
+                s03_swiper_slide.slideTo(index);
             });
-
-            // tab click → scroll
-            s03_swiper_tab.slides.forEach((slide, index) => {
-                slide._s03Click = (e) => {
-                    e.preventDefault();
-
-                    // 즉시 UI 반영
-                    s03_swiper_slide.slideTo(index);
-                    s03_swiper_tab.slides.forEach((s, i) => {
-                        s.classList.toggle("active", i === index);
-                    });
-
-                    // scroll 이동
-                    const targetScroll =
-                        s03ST.start +
-                        (s03ST.end - s03ST.start) * (index / (slideCount - 1));
-
-                    gsap.to(window, {
-                        scrollTo: targetScroll,
-                        duration: 0.25,
-                        ease: "power1.out"
-                    });
-                };
-
-                slide.addEventListener("click", slide._s03Click);
-            });
-        }
-
-        function killS03Scroll() {
-            if (s03ST) {
-                s03ST.kill();
-                s03ST = null;
-            }
-
-            if (s03_swiper_tab) {
-                s03_swiper_tab.slides.forEach(slide => {
-                    if (slide._s03Click) {
-                        slide.removeEventListener("click", slide._s03Click);
-                        delete slide._s03Click;
-                    }
-                });
-            }
-        }
-
-        /* ---------- Setup ---------- */
-
-        function setupS03() {
-            killS03Scroll();
-            killS03Swiper();
-
-            initS03Swiper();
-
-            if (window.innerWidth >= 768) {
-                initS03Scroll();
-            }
-        }
-
-        /* ---------- Init & Resize ---------- */
-
-        setupS03();
-
-        window.addEventListener("resize", () => {
-            const nowPC = window.innerWidth >= 768;
-
-            if (nowPC !== isPC) {
-                isPC = nowPC;
-                setupS03();
-            }
         });
 
 
