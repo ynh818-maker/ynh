@@ -79,3 +79,15 @@ main#main_page section.s03 .right_wrap .s03-next::before { transform: translateX
 /* s03 tab list: extra space under the "more" button (change the value here) */
 main#main_page section.s03 { --s03-tab-gap: 8px; }
 main#main_page section.s03 article .wrap .left_wrap .swiper { margin-top: var(--s03-tab-gap); }
+
+/* cert page: hide category links, group titles, hidden item */
+main#sub_page.technology.cert section.s02 .tab_wrap { display: none; }
+main#sub_page.technology.cert section.s02 .list_wrap li.cert_hidden { display: none; }
+main#sub_page.technology.cert section.s02 .list_wrap { margin-top: 50px; }
+main#sub_page.technology.cert section.s02 .cert_group_title { margin-bottom: 30px; font-size: 30px; font-weight: 600; line-height: 1.3; }
+main#sub_page.technology.cert section.s02 .list_wrap ul + .cert_group_title { margin-top: 80px; }
+@media (max-width: 767px) {
+    main#sub_page.technology.cert section.s02 .list_wrap { margin-top: 30px; }
+    main#sub_page.technology.cert section.s02 .cert_group_title { margin-bottom: 20px; font-size: 22px; }
+    main#sub_page.technology.cert section.s02 .list_wrap ul + .cert_group_title { margin-top: 50px; }
+}
